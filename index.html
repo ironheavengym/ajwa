@@ -1,0 +1,1148 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ajwa Juice, Ice Cream & Refreshment Centre — Islamabad | 3D Experience</title>
+<meta name="description" content="Ajwa Juice, Ice Cream & Refreshment Centre in Jhangi Sayedan, Islamabad. Fresh juices, creamy shakes, falooda and ice cream. Rated 4.7. Interactive 3D menu. Call +92 312 6703372.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥤</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+:root{
+  --bg:#06130f; --bg-2:#0a1d17; --panel:rgba(255,255,255,.05); --line:rgba(255,255,255,.11);
+  --text:#f4f7f2; --muted:#a8bdb4; --mango:#ffb020; --orange:#ff7a18; --pink:#ff4d8d; --mint:#3ddc97;
+  --grad:linear-gradient(120deg,#ffd54a 0%,#ff9f1c 42%,#ff5d8f 100%);
+  --grad-mint:linear-gradient(120deg,#3ddc97,#b8ffda);
+  --radius:24px; --font:'Outfit',system-ui,-apple-system,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;font-family:var(--font);color:var(--text);background:radial-gradient(900px 620px at 88% -8%,rgba(255,122,24,.2),transparent 62%),radial-gradient(760px 520px at 2% 6%,rgba(61,220,151,.12),transparent 60%),radial-gradient(1100px 760px at 50% 112%,rgba(255,77,141,.15),transparent 62%),var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.5}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.22;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E");mix-blend-mode:soft-light}
+main,header,footer{position:relative;z-index:2}
+img,svg{display:block;max-width:100%} a{color:inherit;text-decoration:none} button,input,textarea{font:inherit} button{color:inherit}
+h1,h2,h3,h4{margin:0;line-height:1.12} p{margin:0} ::selection{background:rgba(255,176,32,.35)}
+:focus-visible{outline:2px solid var(--mango);outline-offset:4px;border-radius:10px}
+.container{width:min(1240px,100% - 40px);margin-inline:auto} section{scroll-margin-top:96px}
+.page-grain{position:fixed;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(circle at 50% 30%,#000 0%,transparent 72%);opacity:.35}
+.cursor-glow{position:fixed;left:0;top:0;width:560px;height:560px;margin:-280px 0 0 -280px;border-radius:50%;pointer-events:none;z-index:1;opacity:0;background:radial-gradient(circle,rgba(255,176,32,.14),rgba(255,77,141,.05) 38%,transparent 68%);transition:opacity .4s;will-change:transform}
+.cursor-glow.visible{opacity:1}
+.scroll-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:130;background:var(--grad);box-shadow:0 0 18px rgba(255,176,32,.8)}
+/* NAV */
+.nav{position:fixed;inset:0 0 auto 0;z-index:90;border-bottom:1px solid transparent;transition:.35s}
+.nav.scrolled{background:rgba(6,19,15,.8);backdrop-filter:blur(20px) saturate(150%);border-bottom-color:var(--line);box-shadow:0 16px 40px -28px rgba(0,0,0,.9)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:78px}
+.brand{display:flex;align-items:center;gap:12px;perspective:600px}
+.brand-mark{width:46px;height:46px;border-radius:15px;background:var(--grad);display:grid;place-items:center;font-weight:900;font-size:1.3rem;color:#1a0d00;transform:rotate(-6deg);box-shadow:0 14px 28px -10px rgba(255,122,24,.9),inset 0 1px 0 rgba(255,255,255,.65);transition:transform .5s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.brand:hover .brand-mark{transform:rotateY(180deg) rotate(-6deg) translateY(-3px)}
+.brand-text strong{display:block;font-size:1.04rem;letter-spacing:-.015em}.brand-text span{display:block;font-size:.66rem;color:var(--muted);letter-spacing:.15em;text-transform:uppercase;margin-top:3px}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{padding:9px 14px;border-radius:999px;font-size:.9rem;color:#d9e6df;transition:.25s}
+.nav-links a:hover,.nav-links a.active{background:rgba(255,255,255,.07);color:#fff}.nav-links a.active{color:var(--mango)}
+.nav-cta,.cart-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;background:var(--grad);color:#1a0d00;font-weight:700;font-size:.88rem;box-shadow:0 14px 30px -14px rgba(255,122,24,.95);transition:transform .25s,box-shadow .25s;border:0;cursor:pointer}
+.nav-cta:hover,.cart-btn:hover{transform:translateY(-2px) scale(1.02)}
+.cart-btn{background:rgba(255,255,255,.07);color:#fff;border:1px solid var(--line);box-shadow:none;position:relative}
+.cart-count{position:absolute;top:-7px;right:-7px;min-width:22px;height:22px;padding:0 6px;border-radius:99px;background:var(--grad);color:#1a0d00;font-size:.68rem;font-weight:900;display:grid;place-items:center;border:2px solid var(--bg)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.nav-toggle{display:none;width:44px;height:44px;border-radius:13px;border:1px solid var(--line);background:rgba(255,255,255,.05);place-items:center;cursor:pointer}
+.nav-toggle span{display:block;width:18px;height:2px;background:currentColor;border-radius:2px;position:relative;transition:.2s}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:currentColor;border-radius:2px;transition:.25s}
+.nav-toggle span::before{top:-6px}.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+.mobile-menu{display:none;position:fixed;top:86px;left:16px;right:16px;z-index:89;padding:14px;border-radius:22px;border:1px solid var(--line);background:rgba(8,24,19,.97);backdrop-filter:blur(20px);box-shadow:0 34px 70px -24px rgba(0,0,0,.95)}
+.mobile-menu.open{display:grid;gap:6px;animation:menuIn .28s ease both}
+.mobile-menu a{padding:12px 14px;border-radius:12px;font-size:.95rem}.mobile-menu a:hover{background:rgba(255,255,255,.07)}
+@keyframes menuIn{from{opacity:0;transform:translateY(-10px) scale(.98)}to{opacity:1;transform:none}}
+/* HERO */
+.hero{position:relative;padding:132px 0 0;overflow:hidden;perspective:1600px}
+.hero-bg{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.45;animation:orbFloat 14s ease-in-out infinite;will-change:transform}
+.orb-1{width:440px;height:440px;background:rgba(255,122,24,.3);right:-120px;top:30px}
+.orb-2{width:340px;height:340px;background:rgba(61,220,151,.16);left:-160px;top:280px;animation-delay:-5s}
+.orb-3{width:300px;height:300px;background:rgba(255,77,141,.2);right:22%;bottom:-160px;animation-delay:-9s}
+@keyframes orbFloat{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(28px,-30px,0) scale(1.08)}}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(28px,5vw,64px);align-items:center;position:relative;transform-style:preserve-3d}
+.pill{display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.045);font-size:.7rem;letter-spacing:.11em;text-transform:uppercase;color:#cfe0d7;backdrop-filter:blur(10px);transform:translateZ(30px)}
+.pill .dot{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(61,220,151,.16);animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgba(61,220,151,.16)}50%{box-shadow:0 0 0 9px rgba(61,220,151,.03)}}
+.hero-kicker{margin:24px 0 13px;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mango);font-weight:600}
+.hero h1{font-size:clamp(2.9rem,5.8vw,4.8rem);line-height:.98;letter-spacing:-.045em;font-weight:800;margin:0 0 22px;text-shadow:0 1px 0 rgba(255,255,255,.06),0 8px 0 rgba(0,0,0,.22),0 20px 38px rgba(0,0,0,.45)}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 18px rgba(255,122,24,.35))}
+.lead{color:var(--muted);font-size:clamp(1rem,1.35vw,1.1rem);line-height:1.7;max-width:47ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:15px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s;position:relative;overflow:hidden;transform-style:preserve-3d}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 20%,rgba(255,255,255,.3) 48%,transparent 76%);transform:translateX(-130%);transition:transform .65s ease;pointer-events:none}
+.btn:hover::after{transform:translateX(130%)}.btn:hover{transform:translateY(-3px) translateZ(10px)}
+.btn-primary{background:var(--grad);color:#1a0d00;box-shadow:0 18px 38px -18px rgba(255,122,24,1)}
+.btn-ghost{background:rgba(255,255,255,.05);border-color:var(--line);color:var(--text)}
+.btn-ghost:hover{background:rgba(255,255,255,.09)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:16px 30px;margin-top:38px;padding-top:26px;border-top:1px solid var(--line)}
+.stat{display:flex;flex-direction:column;gap:3px;font-size:.76rem;color:var(--muted)}.stat strong{font-size:1.04rem;color:var(--text);font-weight:600}.stat .star{color:var(--mango)}
+.hand{font-family:'Caveat',cursive;font-size:1.6rem;color:var(--mango);transform:rotate(-3deg);display:inline-block;margin-top:10px}
+/* 3D STAGE */
+.hero-visual{position:relative;perspective:1600px;transform-style:preserve-3d}
+.hero-visual::before{content:"";position:absolute;inset:8% -10% 12%;background:radial-gradient(circle at 50% 45%,rgba(255,176,32,.22),rgba(255,77,141,.09) 42%,transparent 70%);filter:blur(28px);z-index:0}
+.stage-shell{position:relative;transform-style:preserve-3d}
+.stage-card{--px:0;--py:0;position:relative;aspect-ratio:.94;max-width:560px;margin-inline:auto;border-radius:36px;border:1px solid rgba(255,255,255,.14);overflow:hidden;background:radial-gradient(120% 100% at 50% 0%,rgba(255,176,32,.26),transparent 58%),radial-gradient(100% 100% at 84% 100%,rgba(255,77,141,.24),transparent 62%),radial-gradient(90% 90% at 8% 70%,rgba(61,220,151,.13),transparent 60%),linear-gradient(155deg,rgba(255,255,255,.09),rgba(255,255,255,.018));box-shadow:0 60px 110px -46px rgba(255,122,24,.65),0 28px 60px -36px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,255,255,.18);transform:perspective(1600px) rotateX(calc(var(--py) * -3deg)) rotateY(calc(var(--px) * 3deg));transition:transform .18s ease-out,box-shadow .35s;transform-style:preserve-3d;cursor:grab;touch-action:pan-y;z-index:2}
+.stage-card.dragging{cursor:grabbing;transition:none}
+.stage-card::before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,255,255,.13),transparent 22%),radial-gradient(circle at 50% 110%,rgba(255,176,32,.16),transparent 55%);pointer-events:none;z-index:4}
+.stage-grid{position:absolute;left:-25%;right:-25%;bottom:-16%;height:62%;background-image:linear-gradient(rgba(255,255,255,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.09) 1px,transparent 1px);background-size:42px 42px;transform:perspective(420px) rotateX(62deg);transform-origin:center bottom;mask-image:linear-gradient(to top,#000,transparent 88%);opacity:.38;pointer-events:none}
+#scene{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:2;cursor:grab;touch-action:pan-y}
+#scene.dragging{cursor:grabbing}
+.stage-topline{position:absolute;top:16px;left:16px;right:16px;z-index:8;display:flex;align-items:center;justify-content:space-between;pointer-events:none;transform:translateZ(60px)}
+.live-pill{display:inline-flex;align-items:center;gap:7px;padding:7px 11px;border-radius:999px;background:rgba(6,19,15,.6);border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(12px);font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:#e8f4ee}
+.live-pill i{width:6px;height:6px;border-radius:50%;background:var(--mint);box-shadow:0 0 12px var(--mint);animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.4}}
+.reset-view{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:rgba(6,19,15,.6);backdrop-filter:blur(12px);color:#e8f4ee;cursor:pointer;pointer-events:auto;transition:.25s}
+.reset-view:hover{background:rgba(255,255,255,.14);transform:rotate(-18deg)}
+.float-card{position:absolute;z-index:6;display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:16px;background:rgba(8,24,19,.72);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(14px) saturate(140%);box-shadow:0 20px 40px -22px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.08);transform:translate3d(calc(var(--px) * 16px),calc(var(--py) * 12px),70px);transition:transform .18s ease-out;pointer-events:none;animation:floaty 6s ease-in-out infinite}
+.fc-1{top:15%;left:-5%}.fc-2{bottom:18%;right:-5%;animation-delay:-3s}.fc-3{top:42%;right:-6%;animation-delay:-1.5s}
+.fc-icon{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-size:1.05rem;background:rgba(255,176,32,.15);border:1px solid rgba(255,176,32,.25);flex:0 0 auto}
+.fc-2 .fc-icon{background:rgba(255,77,141,.15);border-color:rgba(255,77,141,.26)}.fc-3 .fc-icon{background:rgba(61,220,151,.15);border-color:rgba(61,220,151,.26)}
+.float-card strong{display:block;font-size:.76rem;line-height:1.2}.float-card small{display:block;font-size:.65rem;color:var(--muted);margin-top:2px}
+@keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -10px}}
+.stage-caption{position:absolute;left:50%;bottom:18px;z-index:8;transform:translateX(-50%) translateZ(55px);display:flex;align-items:center;gap:12px;padding:10px 16px;border-radius:999px;background:rgba(6,19,15,.72);border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(14px);white-space:nowrap;box-shadow:0 14px 30px -18px rgba(0,0,0,.9);pointer-events:none}
+.stage-caption strong{font-size:.8rem}.stage-caption span{font-size:.74rem;color:var(--mango);font-weight:700}
+.stage-fallback{position:absolute;inset:0;z-index:3;display:grid;place-items:center;opacity:0;transition:opacity .5s;pointer-events:none}
+.stage-fallback.show{opacity:1}
+.fallback-scene{position:relative;width:78%;height:68%;transform-style:preserve-3d;animation:fallbackFloat 5s ease-in-out infinite}
+.fallback-item{position:absolute;font-size:clamp(3.4rem,9vw,5.6rem);filter:drop-shadow(0 24px 24px rgba(0,0,0,.48))}
+.fallback-item:nth-child(1){left:4%;bottom:8%;transform:translateZ(70px) rotate(-8deg)}
+.fallback-item:nth-child(2){right:2%;bottom:4%;transform:translateZ(95px) rotate(8deg)}
+.fallback-item:nth-child(3){left:38%;top:0;font-size:clamp(2.4rem,7vw,4rem);transform:translateZ(35px)}
+@keyframes fallbackFloat{0%,100%{transform:translateY(0) rotateY(-4deg)}50%{transform:translateY(-12px) rotateY(4deg)}}
+.product-switch{display:flex;justify-content:center;gap:7px;margin-top:20px;padding:6px;width:max-content;max-width:100%;margin-inline:auto;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.035);backdrop-filter:blur(12px);flex-wrap:wrap}
+.product-btn{border:0;background:transparent;color:#bcd0c6;padding:9px 14px;border-radius:999px;font-size:.8rem;font-weight:600;cursor:pointer;transition:.25s;white-space:nowrap}
+.product-btn:hover{color:#fff;transform:translateY(-1px)}
+.product-btn.active{background:var(--grad);color:#1a0d00;box-shadow:0 12px 24px -12px rgba(255,122,24,.9)}
+.stage-hint{margin-top:12px;text-align:center;font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);transition:opacity .4s}
+.stage-wrap.dragged .stage-hint{opacity:.35}
+.depth-tag{position:absolute;top:-14px;right:24px;z-index:9;padding:6px 12px;border-radius:999px;background:var(--grad);color:#1a0d00;font-size:.62rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;box-shadow:0 12px 26px -10px rgba(255,122,24,.9);transform:rotate(3deg)}
+/* MARQUEE */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.025);overflow:hidden;padding:15px 0;margin-top:56px;transform:perspective(800px) rotateX(2deg)}
+.marquee-track{display:flex;width:max-content;animation:marquee 30s linear infinite}
+.marquee-track span{display:flex;align-items:center;gap:26px;padding-right:26px;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:#c9dbd2;white-space:nowrap}
+.marquee-track b{color:var(--mango);font-weight:600}
+@keyframes marquee{to{transform:translateX(-50%)}}
+/* SECTIONS */
+.section{padding:clamp(66px,9vw,112px) 0;position:relative}
+.section-head{max-width:720px;margin:0 auto clamp(36px,5vw,56px);text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--mango);font-weight:600;margin-bottom:14px}
+.eyebrow::before,.eyebrow::after{content:"";width:26px;height:1px;background:linear-gradient(90deg,transparent,var(--mango))}
+.eyebrow::after{background:linear-gradient(90deg,var(--mango),transparent)}
+.section-head h2{font-size:clamp(1.95rem,3.6vw,2.95rem);letter-spacing:-.032em;margin-bottom:14px;font-weight:700}
+.section-head p{color:var(--muted);line-height:1.68}
+/* 3D CAROUSEL */
+.carousel-stage{perspective:1600px;height:420px;position:relative;overflow:visible;touch-action:pan-y;cursor:grab}
+.carousel-stage.dragging{cursor:grabbing}
+.carousel-ring{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d;transform:rotateX(-14deg) rotateY(var(--ring-angle,0deg));will-change:transform}
+.car-card{position:absolute;left:-145px;top:-185px;width:290px;height:370px;border-radius:26px;border:1px solid rgba(255,255,255,.15);background:linear-gradient(160deg,rgba(255,255,255,.1),rgba(255,255,255,.02));backdrop-filter:blur(10px);transform:rotateY(calc(var(--i) * 60deg)) translateZ(420px);transform-style:preserve-3d;box-shadow:0 34px 60px -30px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,255,255,.16);overflow:hidden;transition:box-shadow .3s;user-select:none}
+.car-card .car-emoji{position:absolute;inset:0;display:grid;place-items:center;font-size:6.2rem;filter:drop-shadow(0 22px 22px rgba(0,0,0,.5));transform:translateZ(70px);animation:carBob 4s ease-in-out infinite}
+@keyframes carBob{0%,100%{translate:0 0}50%{translate:0 -14px}}
+.car-card .car-glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 20%,var(--cg,rgba(255,176,32,.35)),transparent 62%)}
+.car-card .car-info{position:absolute;left:0;right:0;bottom:0;padding:18px;transform:translateZ(50px);background:linear-gradient(to top,rgba(6,19,15,.92),rgba(6,19,15,.55) 60%,transparent)}
+.car-card h3{font-size:1.15rem;margin-bottom:4px}.car-card p{font-size:.8rem;color:#cfe0d7;line-height:1.45}
+.car-card .car-price{position:absolute;top:14px;right:14px;padding:6px 11px;border-radius:999px;background:var(--grad);color:#1a0d00;font-weight:800;font-size:.78rem;transform:translateZ(60px)}
+.car-card.active{box-shadow:0 0 0 2px rgba(255,176,32,.8),0 44px 80px -28px rgba(255,122,24,.75)}
+.carousel-controls{display:flex;justify-content:center;gap:12px;margin-top:26px;align-items:center;flex-wrap:wrap}
+.carousel-detail{text-align:center;margin-top:18px;min-height:28px}
+.carousel-detail strong{color:var(--mango)}
+/* MENU */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:36px}
+.tab{padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#cfe0d7;font-size:.86rem;font-weight:500;cursor:pointer;transition:.25s}
+.tab:hover{background:rgba(255,255,255,.09);color:#fff;transform:translateY(-2px)}
+.tab.active{background:var(--grad);color:#1a0d00;border-color:transparent;font-weight:700;box-shadow:0 16px 32px -16px rgba(255,122,24,.95)}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:20px;perspective:1200px}
+.menu-card{--rx:0deg;--ry:0deg;--lift:0px;--mx:50%;--my:50%;position:relative;padding:22px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(155deg,rgba(255,255,255,.065),rgba(255,255,255,.018));transform:perspective(950px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(var(--lift));transform-style:preserve-3d;transition:transform .22s ease-out,border-color .35s,box-shadow .35s;animation:cardIn .55s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--i,0) * 45ms);overflow:hidden;will-change:transform}
+.menu-card::before{content:"";position:absolute;inset:-1px -1px auto;height:130px;background:radial-gradient(80% 100% at 50% 0%,rgba(255,176,32,.25),transparent 72%);opacity:0;transition:opacity .35s;pointer-events:none}
+.menu-card::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx) var(--my),rgba(255,255,255,.17),transparent 46%);opacity:0;transition:opacity .3s;pointer-events:none}
+.menu-card:hover{--lift:-8px;border-color:rgba(255,176,32,.44);box-shadow:0 30px 54px -28px rgba(255,122,24,.62)}
+.menu-card:hover::before,.menu-card:hover::after{opacity:1}
+.menu-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:17px;transform:translateZ(28px)}
+.menu-emoji{width:56px;height:56px;border-radius:17px;display:grid;place-items:center;font-size:1.7rem;background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.18),rgba(255,255,255,.03));border:1px solid var(--line);box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 14px 24px -18px rgba(0,0,0,.9);transform-style:preserve-3d}
+.price{font-weight:700;font-size:.84rem;color:var(--mango);background:rgba(255,176,32,.11);border:1px solid rgba(255,176,32,.23);padding:6px 11px;border-radius:999px;white-space:nowrap}
+.menu-card h3{font-size:1.13rem;letter-spacing:-.012em;margin-bottom:8px;transform:translateZ(20px)}
+.menu-card p{color:var(--muted);font-size:.9rem;line-height:1.58;min-height:2.8em;transform:translateZ(12px)}
+.menu-foot{display:flex;align-items:center;gap:8px;margin-top:17px;flex-wrap:wrap;transform:translateZ(18px)}
+.cat-tag,.tag{font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;padding:5px 9px;border-radius:999px;font-weight:600}
+.cat-tag{color:#cfe0d7;background:rgba(255,255,255,.06);border:1px solid var(--line)}
+.tag{color:#1a0d00;background:var(--grad)}
+.add-btn{margin-left:auto;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:0;background:var(--grad);color:#1a0d00;font-weight:800;font-size:.8rem;cursor:pointer;transition:.25s;box-shadow:0 10px 22px -12px rgba(255,122,24,.9)}
+.add-btn:hover{transform:translateZ(14px) scale(1.06) rotate(-1deg)}
+.add-btn.added{background:var(--grad-mint)}
+@keyframes cardIn{from{opacity:0;transform:perspective(950px) translateY(18px) rotateX(9deg) scale(.97)}to{opacity:1;transform:perspective(950px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(var(--lift))}}
+.menu-note{text-align:center;color:var(--muted);font-size:.78rem;margin-top:26px}
+.special{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;margin-top:28px;padding:26px;border-radius:26px;border:1px solid rgba(255,176,32,.3);background:radial-gradient(120% 160% at 0% 0%,rgba(255,176,32,.18),transparent 60%),linear-gradient(155deg,rgba(255,255,255,.065),rgba(255,255,255,.02));box-shadow:0 28px 60px -40px rgba(255,122,24,.55),inset 0 1px 0 rgba(255,255,255,.08);position:relative;overflow:hidden}
+.special-emoji{width:68px;height:68px;border-radius:20px;display:grid;place-items:center;font-size:2.1rem;background:rgba(255,176,32,.14);border:1px solid rgba(255,176,32,.26);transform:rotate(-6deg)}
+.special h3{font-size:1.24rem;margin-bottom:6px}.special p{color:var(--muted);font-size:.92rem;line-height:1.58;max-width:64ch}.special .eyebrow{margin-bottom:6px;font-size:.64rem}
+/* BUILDER */
+.builder-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:stretch;perspective:1400px}
+.builder-stage{position:relative;aspect-ratio:1/1.02;border-radius:28px;border:1px solid rgba(255,255,255,.14);overflow:hidden;background:radial-gradient(120% 100% at 50% 0%,rgba(61,220,151,.18),transparent 58%),radial-gradient(100% 100% at 84% 100%,rgba(255,77,141,.2),transparent 62%),linear-gradient(155deg,rgba(255,255,255,.08),rgba(255,255,255,.02));box-shadow:0 40px 80px -40px rgba(61,220,151,.5),0 28px 60px -36px rgba(0,0,0,.9);transform-style:preserve-3d}
+#builderScene{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}
+.builder-stage .stage-caption{bottom:16px}
+.builder-panel{padding:30px;border-radius:28px;border:1px solid var(--line);background:linear-gradient(155deg,rgba(255,255,255,.06),rgba(255,255,255,.02));display:grid;gap:22px;align-content:start}
+.builder-panel h3{font-size:1.35rem;letter-spacing:-.015em}
+.builder-panel .sub{color:var(--muted);font-size:.9rem;margin-top:6px;line-height:1.6}
+.opt-label{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:11px;display:block}
+.chip-row{display:flex;flex-wrap:wrap;gap:9px}
+.chip{padding:11px 15px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.045);font-size:.85rem;font-weight:600;cursor:pointer;transition:.25s;display:inline-flex;gap:8px;align-items:center}
+.chip:hover{transform:translateY(-2px);color:#fff;background:rgba(255,255,255,.09)}
+.chip.active{background:var(--grad);color:#1a0d00;border-color:transparent;box-shadow:0 12px 24px -12px rgba(255,122,24,.9)}
+.dot-col{width:12px;height:12px;border-radius:50%;background:var(--c,#ffb020);box-shadow:inset 0 1px 2px rgba(255,255,255,.6),0 0 10px var(--c,#ffb020)}
+.range-wrap{display:grid;gap:8px}
+input[type=range]{-webkit-appearance:none;width:100%;height:8px;border-radius:99px;background:linear-gradient(90deg,var(--mango),var(--pink));outline:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid var(--mango);box-shadow:0 6px 16px rgba(255,176,32,.6);cursor:pointer}
+.builder-summary{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:17px 18px;border-radius:17px;border:1px solid rgba(255,176,32,.3);background:rgba(255,176,32,.07)}
+.builder-summary strong{font-size:1.35rem;color:var(--mango)}
+.builder-summary small{color:var(--muted);display:block;font-size:.74rem}
+/* FEATURES */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;perspective:1100px}
+.feature{--rx:0deg;--ry:0deg;--lift:0px;padding:27px;border-radius:23px;border:1px solid var(--line);background:linear-gradient(155deg,rgba(255,255,255,.058),rgba(255,255,255,.016));transform:perspective(900px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(var(--lift));transform-style:preserve-3d;transition:transform .22s ease-out,border-color .35s,background .35s,box-shadow .35s;will-change:transform}
+.feature:hover{--lift:-7px;border-color:rgba(61,220,151,.36);background:linear-gradient(155deg,rgba(61,220,151,.1),rgba(255,255,255,.016));box-shadow:0 28px 50px -30px rgba(61,220,151,.42)}
+.feature-ico{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:1.55rem;margin-bottom:19px;background:rgba(255,255,255,.05);border:1px solid var(--line);transform:translateZ(32px);box-shadow:0 16px 26px -20px rgba(0,0,0,.9)}
+.feature h3{font-size:1.06rem;margin-bottom:8px;letter-spacing:-.012em;transform:translateZ(18px)}
+.feature p{color:var(--muted);font-size:.9rem;line-height:1.62;transform:translateZ(10px)}
+/* REVIEWS */
+.reviews-layout{display:grid;grid-template-columns:minmax(280px,340px) 1fr;gap:24px;align-items:start}
+.rating-card{padding:27px;border-radius:25px;border:1px solid var(--line);background:linear-gradient(155deg,rgba(255,255,255,.075),rgba(255,255,255,.02));position:sticky;top:104px;box-shadow:0 30px 60px -42px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,255,255,.07)}
+.rating-big{font-size:3.8rem;font-weight:700;line-height:1;letter-spacing:-.045em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stars{color:var(--mango);letter-spacing:2px;font-size:.95rem}
+.rating-card .stars{font-size:1.18rem;margin:7px 0 8px}
+.rating-card > p{color:var(--muted);font-size:.88rem}.rating-card > p strong{color:var(--text)}
+.bars{display:grid;gap:10px;margin:22px 0}
+.bar-row{display:flex;align-items:center;gap:10px;font-size:.78rem;color:var(--muted)}
+.bar-row > span:first-child{width:26px;flex:0 0 auto}.bar-count{width:20px;text-align:right;flex:0 0 auto}
+.bar{flex:1;height:8px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
+.bar-fill{display:block;height:100%;width:0;border-radius:99px;background:var(--grad);transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.reveal.in .bar-fill{width:var(--w)}
+.rating-meta{font-size:.78rem;color:var(--muted);padding-top:17px;border-top:1px solid var(--line);line-height:1.65}
+.review-list{display:grid;gap:14px}
+.review-card{padding:21px 23px;border-radius:19px;border:1px solid var(--line);background:linear-gradient(155deg,rgba(255,255,255,.058),rgba(255,255,255,.018));transition:border-color .3s,transform .3s,box-shadow .3s}
+.review-card:hover{border-color:rgba(255,255,255,.22);transform:translateY(-3px) rotateX(1deg);box-shadow:0 22px 40px -30px rgba(0,0,0,.9)}
+.review-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.avatar{width:43px;height:43px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:.84rem;color:#1a0d00;background:var(--grad);flex:0 0 auto;box-shadow:0 12px 22px -14px rgba(255,122,24,.9)}
+.review-head strong{display:block;font-size:.95rem;margin-bottom:2px}.review-head .stars{font-size:.8rem;letter-spacing:1px}
+.review-tag{margin-left:auto;font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;padding:5px 9px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:#cfe0d7;white-space:nowrap}
+.review-card p{color:#cfe0d7;font-size:.92rem;line-height:1.62}
+.review-form{margin-top:24px;padding:28px;border-radius:25px;border:1px solid var(--line);background:linear-gradient(155deg,rgba(255,255,255,.062),rgba(255,255,255,.02));display:grid;gap:17px;box-shadow:0 30px 60px -46px rgba(0,0,0,.9)}
+.review-form h3{font-size:1.12rem}.review-form .sub{color:var(--muted);font-size:.86rem;margin-top:-9px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:grid;gap:8px}
+.field label{font-size:.7rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);font-weight:600}
+input,textarea{width:100%;padding:13px 15px;border-radius:13px;border:1px solid var(--line);background:rgba(0,0,0,.26);color:var(--text);font-family:inherit;font-size:.94rem;transition:border-color .25s,box-shadow .25s}
+input::placeholder,textarea::placeholder{color:#6f877d}
+input:focus,textarea:focus{outline:none;border-color:rgba(255,176,32,.62);box-shadow:0 0 0 4px rgba(255,176,32,.12);background:rgba(0,0,0,.34)}
+textarea{resize:vertical;min-height:108px}
+.star-picker{display:flex;gap:7px;font-size:1.8rem;line-height:1}
+.star-picker button{background:none;border:0;padding:0;cursor:pointer;color:rgba(255,255,255,.22);transition:transform .15s,color .15s,filter .15s;font-size:inherit;line-height:1}
+.star-picker button.on{color:var(--mango);filter:drop-shadow(0 5px 10px rgba(255,176,32,.32))}
+.star-picker button:hover{transform:scale(1.18) rotate(-5deg)}
+.form-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.form-foot small{color:var(--muted);font-size:.76rem;max-width:46ch}
+/* VISIT */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch;perspective:1200px}
+.visit-card,.map-card{border-radius:27px;border:1px solid var(--line);background:linear-gradient(155deg,rgba(255,255,255,.062),rgba(255,255,255,.02))}
+.visit-card{--rx:0deg;--ry:0deg;--lift:0px;padding:29px;transform:perspective(1100px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(var(--lift));transition:transform .22s ease-out,border-color .3s,box-shadow .3s;transform-style:preserve-3d}
+.visit-card:hover{--lift:-4px;border-color:rgba(255,176,32,.24);box-shadow:0 32px 60px -40px rgba(255,122,24,.4)}
+.visit-card h3{font-size:1.3rem;transform:translateZ(20px)}
+.info-list{list-style:none;margin:23px 0 27px;padding:0;display:grid;gap:19px}
+.info-list li{display:flex;gap:14px;align-items:flex-start;transform:translateZ(12px)}
+.ico{width:42px;height:42px;flex:0 0 auto;border-radius:13px;display:grid;place-items:center;background:rgba(255,176,32,.12);border:1px solid rgba(255,176,32,.23);font-size:1.08rem;box-shadow:0 12px 22px -18px rgba(255,176,32,.7)}
+.info-list strong{display:block;font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin-bottom:4px;font-weight:700}
+.info-list p{font-size:.95rem;line-height:1.57}.info-list a:hover{color:var(--mango)}
+.copy-btn{margin-left:8px;padding:3px 8px;font-size:.66rem;border-radius:8px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:#dfeee7;cursor:pointer;transition:.2s}
+.copy-btn:hover{background:rgba(255,255,255,.14);transform:translateY(-1px)}
+.visit-actions{display:flex;flex-wrap:wrap;gap:10px;transform:translateZ(18px)}
+.fine{color:var(--muted);font-size:.75rem;line-height:1.62;margin-top:19px}
+.map-card{position:relative;overflow:hidden;padding:0;min-height:430px;box-shadow:0 30px 60px -44px rgba(0,0,0,.95)}
+.map-card iframe{width:100%;height:100%;min-height:430px;border:0;display:block;filter:saturate(.78) contrast(1.04) brightness(.88)}
+.map-link{position:absolute;left:16px;bottom:16px;padding:11px 15px;border-radius:13px;background:rgba(8,24,19,.9);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.17);font-size:.8rem;font-weight:600;transition:.25s}
+.map-link:hover{background:rgba(8,24,19,1);transform:translateY(-2px)}
+/* FOOTER */
+.footer{border-top:1px solid var(--line);padding:56px 0 32px;background:rgba(0,0,0,.3)}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:34px}
+.footer-brand p{color:var(--muted);font-size:.9rem;line-height:1.68;margin-top:17px;max-width:35ch}
+.footer h4{font-size:.7rem;letter-spacing:.19em;text-transform:uppercase;color:var(--muted);margin-bottom:15px;font-weight:700}
+.footer-links{display:grid;gap:11px;font-size:.9rem;color:#d7e6de}
+.footer-links a{transition:color .2s,transform .2s;width:max-content;max-width:100%}
+.footer-links a:hover{color:var(--mango);transform:translateX(3px)}
+.footer-bottom{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:40px;padding-top:23px;border-top:1px solid var(--line);font-size:.77rem;color:var(--muted)}
+/* CART / TOAST */
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,150%);z-index:160;padding:14px 20px;border-radius:15px;background:rgba(10,30,24,.97);border:1px solid rgba(255,176,32,.4);color:#fff;font-size:.88rem;box-shadow:0 24px 60px -22px rgba(0,0,0,.95);transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .3s;opacity:0;max-width:calc(100% - 32px);text-align:center;backdrop-filter:blur(14px)}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.fab{position:fixed;right:16px;bottom:16px;z-index:90;width:60px;height:60px;border-radius:50%;display:none;place-items:center;background:var(--grad);color:#1a0d00;box-shadow:0 18px 40px -14px rgba(255,122,24,1);font-size:1.45rem;transition:transform .25s}
+.fab:hover{transform:translateY(-3px) rotate(6deg)}
+.cart-overlay{position:fixed;inset:0;background:rgba(0,0,0,.6);backdrop-filter:blur(4px);z-index:110;opacity:0;pointer-events:none;transition:opacity .3s}
+.cart-overlay.open{opacity:1;pointer-events:auto}
+.cart-drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);z-index:120;background:linear-gradient(180deg,#0a211a,#06130f);border-left:1px solid var(--line);transform:translateX(105%);transition:transform .45s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;box-shadow:-30px 0 60px rgba(0,0,0,.5)}
+.cart-drawer.open{transform:translateX(0)}
+.cart-head{padding:22px 22px 16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.cart-head h3{font-size:1.15rem}
+.cart-close{width:38px;height:38px;border-radius:11px;border:1px solid var(--line);background:rgba(255,255,255,.05);cursor:pointer;font-size:1rem}
+.cart-items{flex:1;overflow:auto;padding:16px 22px;display:grid;gap:12px;align-content:start}
+.cart-empty{text-align:center;color:var(--muted);padding:40px 10px;font-size:.9rem;line-height:1.6}
+.cart-item{display:flex;gap:12px;align-items:center;padding:13px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.04);transform:translateZ(0)}
+.cart-item .ci-emoji{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.4rem;background:rgba(255,255,255,.06);border:1px solid var(--line);flex:0 0 auto}
+.cart-item strong{font-size:.9rem;display:block}.cart-item small{color:var(--muted);font-size:.76rem}
+.qty{display:flex;align-items:center;gap:8px;margin-left:auto}
+.qty button{width:28px;height:28px;border-radius:9px;border:1px solid var(--line);background:rgba(255,255,255,.06);cursor:pointer;font-weight:700}
+.cart-foot{padding:20px 22px 24px;border-top:1px solid var(--line);display:grid;gap:14px}
+.cart-total{display:flex;justify-content:space-between;font-size:1rem}.cart-total strong{color:var(--mango);font-size:1.25rem}
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .reveal.in{opacity:1;transform:none}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:44px}.hero-copy{max-width:700px}.stage-card{max-width:560px}
+  .reviews-layout{grid-template-columns:1fr}.rating-card{position:static}
+  .visit-grid,.builder-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}
+  .carousel-stage{height:380px}.car-card{width:250px;height:330px;left:-125px;top:-165px}.car-card .car-emoji{font-size:5rem}
+}
+@media (max-width:900px){.nav-links,.nav-cta{display:none}.nav-toggle{display:grid}}
+@media (max-width:760px){
+  .special{grid-template-columns:auto 1fr}.special .btn{grid-column:1/-1;width:100%}
+  .fc-1{left:1%}.fc-2{right:1%}.fc-3{display:none}
+  .carousel-stage{height:340px}
+}
+@media (max-width:640px){
+  .container{width:calc(100% - 32px)}.nav-inner{height:72px}.mobile-menu{top:78px}.hero{padding-top:102px}
+  .hero h1{font-size:clamp(2.65rem,13vw,3.55rem)}.hero-kicker{font-size:.66rem;letter-spacing:.15em}
+  .hero-stats{gap:15px 22px}.hero-actions .btn{flex:1 1 auto}
+  .stage-card{aspect-ratio:.9;border-radius:28px}
+  .float-card{padding:8px 10px;border-radius:13px;gap:8px}.fc-icon{width:29px;height:29px;border-radius:9px;font-size:.86rem}
+  .float-card strong{font-size:.68rem}.float-card small{font-size:.59rem}.fc-1{top:13%}.fc-2{bottom:17%}
+  .stage-caption{bottom:14px;padding:8px 12px;gap:9px}.stage-caption strong{font-size:.7rem}.stage-caption span{font-size:.66rem}
+  .product-switch{width:100%;gap:4px;padding:5px}.product-btn{flex:1;padding:9px 8px;font-size:.73rem}
+  .form-row{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr;gap:28px}.fab{display:grid}
+  .menu-grid{grid-template-columns:1fr}.review-tag{display:none}.review-card{padding:18px}.review-form{padding:22px}
+  .visit-card{padding:23px}.footer{padding-bottom:96px}.cursor-glow{display:none}.section{padding:64px 0}
+  .builder-panel{padding:22px}.builder-stage{aspect-ratio:1/1}
+}
+@media (max-width:380px){.float-card small{display:none}.stage-caption{max-width:calc(100% - 24px)}.stage-caption strong{overflow:hidden;text-overflow:ellipsis}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}.cursor-glow{display:none}}
+</style>
+<script type="importmap">
+{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+<div class="page-grain" aria-hidden="true"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#home" aria-label="Ajwa Juice home"><div class="brand-mark">A</div><div class="brand-text"><strong>Ajwa Juice</strong><span>Ice Cream · Refreshments</span></div></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#showcase">3D Showcase</a><a href="#menu">Menu</a><a href="#builder">Build a Shake</a><a href="#why">Why Ajwa</a><a href="#reviews">Reviews</a><a href="#visit">Visit us</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="cart-btn" id="cartBtn" type="button" aria-label="Open your order">🛒 Basket <span class="cart-count" id="cartCount">0</span></button>
+      <a class="nav-cta" href="tel:+923126703372">📞 +92 312 6703372</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#showcase">3D Showcase</a><a href="#menu">Menu</a><a href="#builder">Build a Shake</a><a href="#why">Why Ajwa</a><a href="#reviews">Reviews</a><a href="#visit">Visit us</a>
+  <a class="btn btn-primary" href="tel:+923126703372">Call +92 312 6703372</a>
+</div>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg" aria-hidden="true"><span class="orb orb-1"></span><span class="orb orb-2"></span><span class="orb orb-3"></span></div>
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <span class="pill"><span class="dot"></span> Dine-in · Jhangi Sayedan, Islamabad</span>
+        <p class="hero-kicker">Ajwa Juice, Ice Cream &amp; Refreshment Centre</p>
+        <h1>Fresh sip.<br><span class="grad">Happy scoop.</span></h1>
+        <p class="lead">Your neighbourhood stop for freshly pressed juices, thick creamy shakes, royal falooda and slow-churned ice cream — blended to order, right on Main Street near Allied Bank. Now in extra-deep 3D.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">Explore the menu →</a>
+          <a class="btn btn-ghost" href="#builder">🧪 Build your 3D shake</a>
+        </div>
+        <span class="hand">drag the 3D glass — it really spins! ✦</span>
+        <div class="hero-stats">
+          <div class="stat"><strong>4.7 <span class="star">★</span></strong><span>18 reviews</span></div>
+          <div class="stat"><strong>Rs 1–1,000</strong><span>per person · reported by 7</span></div>
+          <div class="stat"><strong>6 in 3D</strong><span>Real-time models</span></div>
+          <div class="stat"><strong>Dine-in</strong><span>Seating available</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" id="stageWrap" style="--d:.12s">
+        <div class="stage-shell">
+          <div class="stage-card" id="stageCard">
+            <span class="depth-tag">✦ Extra 3D</span>
+            <div class="stage-grid" aria-hidden="true"></div>
+            <canvas id="scene" aria-label="Interactive 3D model of Ajwa date juice in a glass"></canvas>
+            <div class="stage-fallback" id="stageFallback" aria-hidden="true"><div class="fallback-scene"><span class="fallback-item">🥤</span><span class="fallback-item">🍦</span><span class="fallback-item">🍊</span></div></div>
+            <div class="stage-topline">
+              <span class="live-pill"><i></i> Real-time 3D · Drag me</span>
+              <button class="reset-view" id="resetView" type="button" aria-label="Reset 3D view" title="Reset view"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></button>
+            </div>
+            <div class="float-card fc-1"><span class="fc-icon">🍊</span><span><strong>Fresh fruit</strong><small>Pressed to order</small></span></div>
+            <div class="float-card fc-2"><span class="fc-icon">⭐</span><span><strong>4.7 rated</strong><small>18 happy reviews</small></span></div>
+            <div class="float-card fc-3"><span class="fc-icon">🧊</span><span><strong>Extra cold</strong><small>Ice, bubbles &amp; glow</small></span></div>
+            <div class="stage-caption"><strong id="stageProductName">Ajwa Date Juice</strong><span id="stageProductPrice">Rs 350</span></div>
+          </div>
+          <div class="product-switch" role="tablist" aria-label="Choose a 3D product">
+            <button class="product-btn active" type="button" role="tab" aria-selected="true" data-product="juice">🥤 Juice</button>
+            <button class="product-btn" type="button" role="tab" aria-selected="false" data-product="icecream">🍦 Ice Cream</button>
+            <button class="product-btn" type="button" role="tab" aria-selected="false" data-product="falooda">🍨 Falooda</button>
+            <button class="product-btn" type="button" role="tab" aria-selected="false" data-product="shake">🥛 Shake</button>
+            <button class="product-btn" type="button" role="tab" aria-selected="false" data-product="kulfi">🍥 Kulfi</button>
+            <button class="product-btn" type="button" role="tab" aria-selected="false" data-product="lassi">🥭 Mango</button>
+          </div>
+          <div class="stage-hint">Drag to rotate · Scroll to zoom · Tap a flavour to switch</div>
+        </div>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true"><div class="marquee-track">
+      <span>Fresh pressed juices <b>✦</b> Creamy shakes <b>✦</b> Ice cream scoops <b>✦</b> Royal falooda <b>✦</b> Ajwa specials <b>✦</b> Now in 3D <b>✦</b> Dine-in friendly <b>✦</b></span>
+      <span>Fresh pressed juices <b>✦</b> Creamy shakes <b>✦</b> Ice cream scoops <b>✦</b> Royal falooda <b>✦</b> Ajwa specials <b>✦</b> Now in 3D <b>✦</b> Dine-in friendly <b>✦</b></span>
+    </div></div>
+  </section>
+
+  <!-- 3D CAROUSEL -->
+  <section class="section" id="showcase" style="padding-top:clamp(50px,7vw,80px)">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">3D Showcase</span>
+        <h2>Spin through the flavours</h2>
+        <p>A real 3D ring of our best sellers. Drag the carousel, click a card — it loads in the big 3D stage above.</p>
+      </div>
+      <div class="carousel-stage reveal" id="carouselStage" aria-label="3D product carousel — drag to rotate">
+        <div class="carousel-ring" id="carouselRing"></div>
+      </div>
+      <div class="carousel-controls reveal">
+        <button class="btn btn-ghost" id="carPrev" type="button">← Prev</button>
+        <button class="btn btn-primary" id="carAuto" type="button">⏸ Pause spin</button>
+        <button class="btn btn-ghost" id="carNext" type="button">Next →</button>
+      </div>
+      <p class="carousel-detail reveal" id="carDetail">Tap a card to load it in 3D — <strong>Ajwa Date Juice · Rs 350</strong></p>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="section" id="menu" style="padding-top:20px">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">The menu</span>
+        <h2>Cold, creamy &amp; made fresh</h2>
+        <p>Hover any card — it tilts in 3D. Add favourites to your basket and order in one tap.</p>
+      </div>
+      <div class="tabs reveal" role="group" aria-label="Filter menu by category">
+        <button class="tab active" data-cat="all" aria-pressed="true">All</button>
+        <button class="tab" data-cat="juice" aria-pressed="false">Juices</button>
+        <button class="tab" data-cat="icecream" aria-pressed="false">Ice Cream</button>
+        <button class="tab" data-cat="shake" aria-pressed="false">Shakes</button>
+        <button class="tab" data-cat="refresh" aria-pressed="false">Refreshments</button>
+      </div>
+      <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+      <div class="special reveal">
+        <div class="special-emoji" aria-hidden="true">🌴</div>
+        <div><span class="eyebrow">House favourite</span><h3>Ajwa Date Juice — Rs 350</h3><p>Our signature blend of creamy Ajwa dates, chilled milk, roasted nuts and a whisper of cardamom. Blended only when you order.</p></div>
+        <a class="btn btn-primary" href="tel:+923126703372">Order on call</a>
+      </div>
+      <p class="menu-note">Prices are approximate and may change. Reported range: Rs 1–1,000 per person (reported by 7 people).</p>
+    </div>
+  </section>
+
+  <!-- BUILDER -->
+  <section class="section" id="builder" style="padding-top:20px">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Interactive 3D Builder</span>
+        <h2>Build your dream shake in 3D</h2>
+        <p>Pick a fruit, set the sweetness, add toppings — watch the glass rebuild itself in real time.</p>
+      </div>
+      <div class="builder-grid">
+        <div class="builder-stage reveal" id="builderStage">
+          <canvas id="builderScene" aria-label="Interactive 3D shake builder"></canvas>
+          <div class="stage-caption"><strong id="builderName">Mango Cream Shake</strong><span id="builderPrice">Rs 270</span></div>
+        </div>
+        <div class="builder-panel reveal" style="--d:.1s">
+          <div><h3>Your custom shake</h3><p class="sub">Changes update the 3D model instantly. Drag the glass to orbit it.</p></div>
+          <div>
+            <span class="opt-label">1 · Choose your fruit</span>
+            <div class="chip-row" id="fruitRow">
+              <button class="chip active" data-fruit="mango" type="button"><span class="dot-col" style="--c:#ffb020"></span>🥭 Mango</button>
+              <button class="chip" data-fruit="strawberry" type="button"><span class="dot-col" style="--c:#ff4d6d"></span>🍓 Strawberry</button>
+              <button class="chip" data-fruit="banana" type="button"><span class="dot-col" style="--c:#ffe45e"></span>🍌 Banana</button>
+              <button class="chip" data-fruit="chocolate" type="button"><span class="dot-col" style="--c:#7c4a21"></span>🍫 Chocolate</button>
+              <button class="chip" data-fruit="oreo" type="button"><span class="dot-col" style="--c:#3b3b4f"></span>🍪 Oreo</button>
+            </div>
+          </div>
+          <div class="range-wrap">
+            <span class="opt-label">2 · Sweetness &amp; thickness — <span id="sweetLabel" style="color:var(--mango)">Medium · 55%</span></span>
+            <input type="range" id="sweetRange" min="20" max="100" value="55" aria-label="Sweetness level">
+          </div>
+          <div>
+            <span class="opt-label">3 · Toppings</span>
+            <div class="chip-row" id="toppingRow">
+              <button class="chip active" data-top="cream" type="button" aria-pressed="true">🍦 Whipped cream +30</button>
+              <button class="chip active" data-top="cherry" type="button" aria-pressed="true">🍒 Cherry +20</button>
+              <button class="chip" data-top="mint" type="button" aria-pressed="false">🌿 Mint +10</button>
+              <button class="chip" data-top="sprinkles" type="button" aria-pressed="false">✨ Sprinkles +25</button>
+              <button class="chip" data-top="nuts" type="button" aria-pressed="false">🥜 Roasted nuts +40</button>
+            </div>
+          </div>
+          <div class="builder-summary"><div><small id="builderDesc">Mango · Medium sweetness · Cream + Cherry</small><strong>Your shake</strong></div><strong id="builderTotal">Rs 270</strong></div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <button class="btn btn-primary" id="builderAdd" type="button">＋ Add my 3D shake to basket</button>
+            <button class="btn btn-ghost" id="builderRandom" type="button">🎲 Surprise me</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="section" id="why" style="padding-top:20px">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Why Ajwa</span>
+        <h2>A little stop that feels like a treat</h2>
+        <p>Simple things done well — fresh fruit, clean counters, quick service and a cool seat to enjoy it in.</p>
+      </div>
+      <div class="features reveal">
+        <article class="feature" data-tilt><div class="feature-ico">🍊</div><h3>Fruit pressed fresh</h3><p>Every glass is made when you order, from fruit that arrives fresh each morning. No shortcuts, no syrups.</p></article>
+        <article class="feature" data-tilt><div class="feature-ico">🧼</div><h3>Clean &amp; hygienic</h3><p>Sealed ingredients, sanitised counters and gloves on every prep — because fresh should always mean safe.</p></article>
+        <article class="feature" data-tilt><div class="feature-ico">⚡</div><h3>Quick service</h3><p>Most orders are ready in under five minutes — perfect for a quick stop on Main Street.</p></article>
+        <article class="feature" data-tilt><div class="feature-ico">🪑</div><h3>Dine-in comfort</h3><p>Sit down, cool off and enjoy your shake without the rush. Seating is available inside.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section" id="reviews" style="padding-top:20px">
+    <div class="container">
+      <div class="section-head reveal"><span class="eyebrow">Reviews</span><h2>4.7 stars from 18 customers</h2><p>Real feedback from people who stopped by for a juice, a shake or a scoop.</p></div>
+      <div class="reviews-layout">
+        <aside class="rating-card reveal">
+          <div class="rating-big">4.7</div><div class="stars" aria-hidden="true">★★★★★</div><p>Based on <strong>18 reviews</strong></p>
+          <div class="bars">
+            <div class="bar-row"><span>5★</span><div class="bar"><i class="bar-fill" style="--w:78%"></i></div><span class="bar-count">14</span></div>
+            <div class="bar-row"><span>4★</span><div class="bar"><i class="bar-fill" style="--w:17%"></i></div><span class="bar-count">3</span></div>
+            <div class="bar-row"><span>3★</span><div class="bar"><i class="bar-fill" style="--w:6%"></i></div><span class="bar-count">1</span></div>
+            <div class="bar-row"><span>2★</span><div class="bar"><i class="bar-fill" style="--w:0%"></i></div><span class="bar-count">0</span></div>
+            <div class="bar-row"><span>1★</span><div class="bar"><i class="bar-fill" style="--w:0%"></i></div><span class="bar-count">0</span></div>
+          </div>
+          <div class="rating-meta">Rs 1–1,000 per person<br>Reported by 7 people<br>Dine-in available</div>
+        </aside>
+        <div class="review-list" id="reviewList">
+          <article class="review-card reveal"><div class="review-head"><div class="avatar">HR</div><div><strong>Hamza R.</strong><div class="stars" aria-label="5 out of 5 stars">★★★★★</div></div><span class="review-tag">Dine-in</span></div><p>“Best Ajwa date juice in Islamabad. Thick, cold and not too sweet — exactly how a fresh juice should taste.”</p></article>
+          <article class="review-card reveal" style="--d:.06s"><div class="review-head"><div class="avatar">AK</div><div><strong>Ayesha K.</strong><div class="stars" aria-label="5 out of 5 stars">★★★★★</div></div><span class="review-tag">Family</span></div><p>“Took my kids for the sundae and mango shake. Clean place, quick service and very friendly staff.”</p></article>
+          <article class="review-card reveal" style="--d:.12s"><div class="review-head"><div class="avatar">BM</div><div><strong>Bilal M.</strong><div class="stars" aria-label="4 out of 5 stars">★★★★☆</div></div><span class="review-tag">Dine-in</span></div><p>“Great value for money. The watermelon cooler was refreshing after a long day. Parking is a bit tight.”</p></article>
+          <article class="review-card reveal" style="--d:.18s"><div class="review-head"><div class="avatar">ST</div><div><strong>Sana T.</strong><div class="stars" aria-label="5 out of 5 stars">★★★★★</div></div><span class="review-tag">Takeaway</span></div><p>“The falooda is a must-try. Portions are generous and everything tastes freshly made.”</p></article>
+        </div>
+      </div>
+      <form class="review-form reveal" id="reviewForm" novalidate>
+        <h3>Leave a quick review</h3><p class="sub">Been here? Tell others what you tried.</p>
+        <div class="field"><label id="ratingLabel">Your rating</label>
+          <div class="star-picker" id="starPicker" role="radiogroup" aria-labelledby="ratingLabel">
+            <button type="button" role="radio" aria-checked="false" aria-label="1 star">★</button><button type="button" role="radio" aria-checked="false" aria-label="2 stars">★</button><button type="button" role="radio" aria-checked="false" aria-label="3 stars">★</button><button type="button" role="radio" aria-checked="false" aria-label="4 stars">★</button><button type="button" role="radio" aria-checked="false" aria-label="5 stars">★</button>
+          </div></div>
+        <div class="form-row">
+          <div class="field"><label for="revName">Your name</label><input id="revName" type="text" placeholder="e.g. Ali Khan" autocomplete="name" maxlength="50"></div>
+          <div class="field"><label for="revVisit">What did you try?</label><input id="revVisit" type="text" placeholder="e.g. Ajwa date juice" maxlength="60"></div>
+        </div>
+        <div class="field"><label for="revText">Your review</label><textarea id="revText" placeholder="How was the juice, the scoop, the service?" maxlength="500"></textarea></div>
+        <div class="form-foot"><small>Demo reviews are saved only on this device.</small><button class="btn btn-primary" type="submit">Submit review</button></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="section" id="visit" style="padding-top:20px">
+    <div class="container">
+      <div class="section-head reveal"><span class="eyebrow">Visit us</span><h2>Find us in Jhangi Sayedan</h2><p>Main Street, right near Allied Bank — easy to spot and easy to reach.</p></div>
+      <div class="visit-grid reveal">
+        <div class="visit-card" data-tilt>
+          <h3>Ajwa Juice, Ice Cream &amp; Refreshment Centre</h3>
+          <ul class="info-list">
+            <li><span class="ico">📍</span><div><strong>Address</strong><p>Main St, near Allied Bank, Jhangi Sayedan, Islamabad, Pakistan</p></div></li>
+            <li><span class="ico">📞</span><div><strong>Phone</strong><p><a href="tel:+923126703372">+92 312 6703372</a></p></div></li>
+            <li><span class="ico">➕</span><div><strong>Plus code</strong><p>JWFX+5M Islamabad, Pakistan <button class="copy-btn" type="button" data-copy="JWFX+5M Islamabad, Pakistan">Copy</button></p></div></li>
+            <li><span class="ico">🍽️</span><div><strong>Dine-in &amp; pricing</strong><p>Dine-in available · Rs 1–1,000 per person (reported by 7 people)</p></div></li>
+          </ul>
+          <div class="visit-actions"><a class="btn btn-primary" href="tel:+923126703372">Call to order</a><a class="btn btn-ghost" href="https://wa.me/923126703372" target="_blank" rel="noopener">WhatsApp us</a></div>
+          <p class="fine">Timings may vary — please call ahead before visiting. Ratings, review count and price range are reported by customers.</p>
+        </div>
+        <div class="map-card">
+          <iframe title="Map showing Ajwa Juice, Ice Cream and Refreshment Centre in Islamabad" src="https://maps.google.com/maps?q=JWFX%2B5M%20Islamabad%2C%20Pakistan&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=JWFX%2B5M+Islamabad+Pakistan" target="_blank" rel="noopener">Open in Google Maps ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a class="brand" href="#home"><div class="brand-mark">A</div><div class="brand-text"><strong>Ajwa Juice</strong><span>Ice Cream · Refreshments</span></div></a><p>Fresh juices, creamy shakes, royal falooda and slow-churned ice cream on Main Street, Jhangi Sayedan, Islamabad.</p></div>
+      <div><h4>Explore</h4><div class="footer-links"><a href="#showcase">3D Showcase</a><a href="#menu">Menu</a><a href="#builder">Build a Shake</a><a href="#why">Why Ajwa</a><a href="#reviews">Reviews</a><a href="#visit">Visit us</a></div></div>
+      <div><h4>Get in touch</h4><div class="footer-links"><a href="tel:+923126703372">+92 312 6703372</a><a href="https://wa.me/923126703372" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&amp;query=JWFX%2B5M+Islamabad+Pakistan" target="_blank" rel="noopener">JWFX+5M Islamabad</a><span>Main St, near Allied Bank, Jhangi Sayedan</span></div></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year">2025</span> Ajwa Juice, Ice Cream &amp; Refreshment Centre. All rights reserved.</span><span>Made with 🧡 in Islamabad · Extra 3D</span></div>
+  </div>
+</footer>
+
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Your basket">
+  <div class="cart-head"><h3>🛒 Your basket</h3><button class="cart-close" id="cartClose" type="button" aria-label="Close basket">✕</button></div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Total</span><strong id="cartTotal">Rs 0</strong></div>
+    <button class="btn btn-primary" id="checkoutBtn" type="button" style="width:100%">Order via WhatsApp →</button>
+    <a class="btn btn-ghost" href="tel:+923126703372" style="width:100%">Call to order instead</a>
+    <small style="color:var(--muted);text-align:center">Pay at the counter · Dine-in available</small>
+  </div>
+</aside>
+
+<a class="fab" href="tel:+923126703372" aria-label="Call Ajwa Juice">📞</a>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+'use strict';
+const $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>Array.prototype.slice.call(c.querySelectorAll(s));
+const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* NAV */
+const nav=$('#nav'), progress=$('#scrollProgress');
+function updateScroll(){const y=scrollY;nav.classList.toggle('scrolled',y>12);const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?Math.min(100,y/max*100):0)+'%';}
+addEventListener('scroll',updateScroll,{passive:true});addEventListener('resize',updateScroll,{passive:true});updateScroll();
+const toggle=$('#navToggle'), mobileMenu=$('#mobileMenu');
+function closeMenu(){mobileMenu.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','Open menu');}
+toggle.addEventListener('click',()=>{const o=mobileMenu.classList.toggle('open');toggle.setAttribute('aria-expanded',o);toggle.setAttribute('aria-label',o?'Close menu':'Open menu');});
+$$('#mobileMenu a').forEach(l=>l.addEventListener('click',closeMenu));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu();closeCart();}});
+document.addEventListener('click',e=>{if(mobileMenu.classList.contains('open')&&!mobileMenu.contains(e.target)&&!toggle.contains(e.target))closeMenu();});
+
+/* TOAST */
+const toast=$('#toast');let toastTimer;
+function showToast(m){toast.textContent=m;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),3800);}
+
+/* CART */
+let cart=[];
+const cartDrawer=$('#cartDrawer'), cartOverlay=$('#cartOverlay'), cartItems=$('#cartItems'), cartTotal=$('#cartTotal'), cartCount=$('#cartCount');
+function openCart(){cartDrawer.classList.add('open');cartOverlay.classList.add('open');}
+function closeCart(){cartDrawer.classList.remove('open');cartOverlay.classList.remove('open');}
+$('#cartBtn').addEventListener('click',openCart);$('#cartClose').addEventListener('click',closeCart);cartOverlay.addEventListener('click',closeCart);
+function cartQty(){return cart.reduce((s,i)=>s+i.qty,0);}
+function renderCart(){
+  cartCount.textContent=cartQty();
+  if(!cart.length){cartItems.innerHTML='<div class="cart-empty">Your basket is empty 🥤<br>Add a juice, shake or scoop from the menu —<br>it will appear here in 3D style.</div>';}
+  else{cartItems.innerHTML=cart.map((it,idx)=>'<div class="cart-item"><div class="ci-emoji">'+it.emoji+'</div><div><strong>'+it.name+'</strong><small>Rs '+it.price+' each</small></div><div class="qty"><button data-dec="'+idx+'" aria-label="Decrease quantity">−</button><span>'+it.qty+'</span><button data-inc="'+idx+'" aria-label="Increase quantity">+</button></div></div>').join('');}
+  cartTotal.textContent='Rs '+cart.reduce((s,i)=>s+i.price*i.qty,0);
+  $$('[data-inc]',cartItems).forEach(b=>b.addEventListener('click',()=>{cart[+b.dataset.inc].qty++;renderCart();}));
+  $$('[data-dec]',cartItems).forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.dec;cart[i].qty--;if(cart[i].qty<1)cart.splice(i,1);renderCart();}));
+}
+function addToCart(item){
+  const found=cart.find(i=>i.name===item.name);
+  if(found)found.qty++;else cart.push({...item,qty:1});
+  renderCart();showToast('Added: '+item.name+' · Rs '+item.price+' 🧡');
+  const btn=$('#cartBtn');btn.style.transform='scale(1.12) rotate(-2deg)';setTimeout(()=>btn.style.transform='',220);
+}
+$('#checkoutBtn').addEventListener('click',()=>{
+  if(!cart.length){showToast('Your basket is empty — add something delicious first 🥤');return;}
+  const lines=cart.map(i=>'• '+i.name+' x'+i.qty+' — Rs '+(i.price*i.qty)).join('%0A');
+  const total=cart.reduce((s,i)=>s+i.price*i.qty,0);
+  window.open('https://wa.me/923126703372?text='+encodeURIComponent('Assalam o Alaikum! I would like to order from Ajwa Juice:')+'%0A'+lines+'%0A'+encodeURIComponent('Total: Rs '+total),'_blank');
+});
+renderCart();
+
+/* MENU */
+const menuData=[
+ {name:'Ajwa Date Juice',cat:'juice',price:350,emoji:'🌴',desc:'Our signature blend — creamy Ajwa dates, milk and a hint of cardamom.',tag:'Signature'},
+ {name:'Fresh Orange Juice',cat:'juice',price:250,emoji:'🍊',desc:'Squeezed to order from sweet, ripe oranges. Nothing added.'},
+ {name:'Watermelon Cooler',cat:'juice',price:220,emoji:'🍉',desc:'Chilled watermelon with mint and a squeeze of lemon.'},
+ {name:'Sugarcane Juice',cat:'juice',price:180,emoji:'🎋',desc:'Freshly pressed, served over ice with lemon.'},
+ {name:'Pomegranate Juice',cat:'juice',price:300,emoji:'🍎',desc:'Deep ruby colour, naturally sweet and refreshing.'},
+ {name:'Mixed Berry Blast',cat:'juice',price:280,emoji:'🍓',desc:'Strawberry, blueberry and apple blended smooth.'},
+ {name:'Chocolate Fudge Cone',cat:'icecream',price:220,emoji:'🍫',desc:'Rich chocolate scoop in a crisp waffle cone.'},
+ {name:'Vanilla Sundae',cat:'icecream',price:250,emoji:'🍦',desc:'Classic vanilla with chocolate sauce and roasted nuts.'},
+ {name:'Mango Ice Cream',cat:'icecream',price:230,emoji:'🥭',desc:'Creamy mango scoop — a summer favourite.'},
+ {name:'Kulfi Malai',cat:'icecream',price:180,emoji:'🍥',desc:'Traditional slow-reduced milk kulfi with pistachio.'},
+ {name:'Sundae Supreme',cat:'icecream',price:350,emoji:'🍨',desc:'Three scoops, sauces, nuts and a cherry on top.',tag:'Popular'},
+ {name:'Mango Shake',cat:'shake',price:250,emoji:'🥤',desc:'Thick mango milkshake, chilled and frothy.'},
+ {name:'Banana Shake',cat:'shake',price:200,emoji:'🍌',desc:'Banana, milk and a touch of honey.'},
+ {name:'Oreo Blast',cat:'shake',price:320,emoji:'🍪',desc:'Cookies blended into a creamy chocolate shake.',tag:'Popular'},
+ {name:'Chocolate Shake',cat:'shake',price:280,emoji:'🍫',desc:'Double chocolate — for the serious sweet tooth.'},
+ {name:'Royal Falooda',cat:'refresh',price:300,emoji:'🍮',desc:'Rose syrup, vermicelli, basil seeds, jelly and ice cream.',tag:'Must try'},
+ {name:'Rooh Afza Milk',cat:'refresh',price:200,emoji:'🌹',desc:'The classic rose milk, served ice cold.'},
+ {name:'Lemon Mint Cooler',cat:'refresh',price:180,emoji:'🍋',desc:'Fresh lemon, mint leaves and crushed ice.'},
+ {name:'Milkshake Float',cat:'refresh',price:280,emoji:'🍹',desc:'Your favourite shake with a float of vanilla.'}
+];
+const catLabel={juice:'Juice',icecream:'Ice Cream',shake:'Shake',refresh:'Refreshment'};
+const menuGrid=$('#menuGrid');
+function renderMenu(filter){
+  const items=filter==='all'?menuData:menuData.filter(i=>i.cat===filter);
+  menuGrid.innerHTML=items.map((it,idx)=>'<article class="menu-card" data-tilt style="--i:'+idx+'"><div class="menu-top"><div class="menu-emoji" aria-hidden="true">'+it.emoji+'</div><span class="price">Rs '+it.price+'</span></div><h3>'+it.name+'</h3><p>'+it.desc+'</p><div class="menu-foot"><span class="cat-tag">'+catLabel[it.cat]+'</span>'+(it.tag?'<span class="tag">'+it.tag+'</span>':'')+'<button class="add-btn" type="button" data-add="'+menuData.indexOf(it)+'">＋ Add</button></div></article>').join('');
+  $$('[data-add]',menuGrid).forEach(b=>b.addEventListener('click',()=>{const it=menuData[+b.dataset.add];addToCart(it);b.classList.add('added');b.textContent='✓ Added';setTimeout(()=>{b.classList.remove('added');b.textContent='＋ Add';},1200);}));
+  attachTiltToNewCards();
+}
+$$('.tab').forEach(tab=>tab.addEventListener('click',()=>{$$('.tab').forEach(b=>{b.classList.remove('active');b.setAttribute('aria-pressed','false');});tab.classList.add('active');tab.setAttribute('aria-pressed','true');renderMenu(tab.dataset.cat);}));
+renderMenu('all');
+
+/* TILT (3D cards) */
+function attachTilt(card){
+  card.addEventListener('pointermove',e=>{
+    if(reducedMotion||e.pointerType==='touch')return;
+    const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+    card.style.setProperty('--ry',((x-.5)*10).toFixed(2)+'deg');card.style.setProperty('--rx',((.5-y)*10).toFixed(2)+'deg');
+    card.style.setProperty('--mx',(x*100).toFixed(1)+'%');card.style.setProperty('--my',(y*100).toFixed(1)+'%');
+  });
+  card.addEventListener('pointerleave',()=>{card.style.setProperty('--rx','0deg');card.style.setProperty('--ry','0deg');card.style.setProperty('--mx','50%');card.style.setProperty('--my','50%');});
+}
+function attachTiltToNewCards(){if(reducedMotion||!matchMedia('(hover: hover)').matches)return;$$('#menuGrid [data-tilt], [data-tilt]').forEach(c=>{if(!c.dataset.tiltReady){c.dataset.tiltReady='1';attachTilt(c);}});}
+
+/* REVEAL + ACTIVE NAV */
+const revealObs=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');revealObs.unobserve(en.target);}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+$$('.reveal').forEach(el=>revealObs.observe(el));
+if('IntersectionObserver' in window){const navLinks=$$('.nav-links a');const so=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)navLinks.forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+en.target.id));}),{rootMargin:'-35% 0px -55% 0px'});$$('main section[id]').forEach(s=>so.observe(s));}
+
+/* CURSOR GLOW + HERO PARALLAX */
+const glow=$('#cursorGlow');
+if(!reducedMotion&&matchMedia('(hover: hover)').matches){
+  addEventListener('pointermove',e=>{glow.classList.add('visible');glow.style.transform='translate3d('+e.clientX+'px,'+e.clientY+'px,0)';
+    const card=$('#stageCard');if(card){const nx=(e.clientX/innerWidth-.5),ny=(e.clientY/innerHeight-.5);card.style.setProperty('--px',(nx*2).toFixed(2));card.style.setProperty('--py',(ny*2).toFixed(2));}
+  },{passive:true});
+}
+
+/* PRODUCT SWITCHER */
+const productInfo={
+  juice:{name:'Ajwa Date Juice',price:'Rs 350',aria:'Interactive 3D model of Ajwa date juice in a glass'},
+  icecream:{name:'Sundae Supreme',price:'Rs 350',aria:'Interactive 3D model of triple scoop ice cream cone'},
+  falooda:{name:'Royal Falooda',price:'Rs 300',aria:'Interactive 3D model of royal falooda'},
+  shake:{name:'Oreo Blast Shake',price:'Rs 320',aria:'Interactive 3D model of a tall chocolate shake with whipped cream'},
+  kulfi:{name:'Kulfi Malai',price:'Rs 180',aria:'Interactive 3D model of traditional kulfi malai'},
+  lassi:{name:'Mango Lassi',price:'Rs 280',aria:'Interactive 3D model of mango lassi'}
+};
+const productButtons=$$('.product-btn');
+function setProduct(key,scroll){
+  const info=productInfo[key];if(!info)return;
+  window.__ajwaProduct=key;
+  productButtons.forEach(b=>{const a=b.dataset.product===key;b.classList.toggle('active',a);b.setAttribute('aria-selected',a);});
+  $('#stageProductName').textContent=info.name;$('#stageProductPrice').textContent=info.price;$('#scene').setAttribute('aria-label',info.aria);
+  dispatchEvent(new CustomEvent('ajwa:product',{detail:key}));
+  if(scroll) $('#home').scrollIntoView({behavior:'smooth'});
+}
+productButtons.forEach((b,idx)=>{
+  b.addEventListener('click',()=>setProduct(b.dataset.product,false));
+  b.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const n=(idx+(e.key==='ArrowRight'?1:-1)+productButtons.length)%productButtons.length;productButtons[n].focus();setProduct(productButtons[n].dataset.product,false);}});
+});
+$('#resetView').addEventListener('click',()=>{dispatchEvent(new CustomEvent('ajwa:reset'));showToast('3D view reset ✦');});
+
+/* 3D CAROUSEL */
+const carData=[
+ {key:'juice',emoji:'🥤',name:'Ajwa Date Juice',price:'Rs 350',desc:'Signature dates, milk & cardamom.',cg:'rgba(255,176,32,.4)'},
+ {key:'icecream',emoji:'🍦',name:'Sundae Supreme',price:'Rs 350',desc:'Three scoops, cherry on top.',cg:'rgba(255,77,141,.4)'},
+ {key:'falooda',emoji:'🍨',name:'Royal Falooda',price:'Rs 300',desc:'Rose milk, jelly & basil seeds.',cg:'rgba(255,105,180,.4)'},
+ {key:'shake',emoji:'🥛',name:'Oreo Blast',price:'Rs 320',desc:'Cookies crushed into cream.',cg:'rgba(150,140,200,.4)'},
+ {key:'kulfi',emoji:'🍥',name:'Kulfi Malai',price:'Rs 180',desc:'Slow-reduced milk, pistachio.',cg:'rgba(255,220,140,.4)'},
+ {key:'lassi',emoji:'🥭',name:'Mango Lassi',price:'Rs 280',desc:'Thick, chilled Alphonso mango.',cg:'rgba(255,160,30,.45)'}
+];
+const ring=$('#carouselRing');
+ring.innerHTML=carData.map((d,i)=>'<article class="car-card" style="--i:'+i+';--cg:'+d.cg+'" data-car="'+i+'"><div class="car-glow"></div><div class="car-emoji">'+d.emoji+'</div><span class="car-price">'+d.price+'</span><div class="car-info"><h3>'+d.name+'</h3><p>'+d.desc+'</p></div></article>').join('');
+let carAngle=0, carAuto=true, carDragging=false, carStartX=0, carStartAngle=0, carVel=0;
+function setRing(){ring.style.setProperty('--ring-angle',carAngle+'deg');markFront();}
+function markFront(){
+  $$('.car-card',ring).forEach(c=>{
+    const i=+c.dataset.car, norm=(( -carAngle/60)%6+6)%6, front=Math.round(norm)%6;
+    c.classList.toggle('active',i===front);
+  });
+}
+function carStep(dir){carAngle+=dir*60;setRing();}
+$('#carPrev').addEventListener('click',()=>carStep(1));
+$('#carNext').addEventListener('click',()=>carStep(-1));
+$('#carAuto').addEventListener('click',e=>{carAuto=!carAuto;e.currentTarget.textContent=carAuto?'⏸ Pause spin':'▶ Auto-spin';});
+$$('.car-card',ring).forEach(c=>c.addEventListener('click',()=>{
+  if(Math.abs(carVel)>6)return;
+  const d=carData[+c.dataset.car];
+  $('#carDetail').innerHTML='Now loading in 3D — <strong>'+d.name+' · '+d.price+'</strong>';
+  setProduct(d.key,true);
+}));
+const carStage=$('#carouselStage');
+carStage.addEventListener('pointerdown',e=>{carDragging=true;carStartX=e.clientX;carStartAngle=carAngle;carVel=0;carStage.classList.add('dragging');carStage.setPointerCapture(e.pointerId);});
+carStage.addEventListener('pointermove',e=>{if(!carDragging)return;const dx=e.clientX-carStartX;carVel=dx-carAngle+carStartAngle;carAngle=carStartAngle+dx*.45;setRing();});
+const endCar=e=>{if(!carDragging)return;carDragging=false;carStage.classList.remove('dragging');};
+carStage.addEventListener('pointerup',endCar);carStage.addEventListener('pointercancel',endCar);
+(function carLoop(){if(carAuto&&!carDragging&&!reducedMotion)carAngle+=0.18;setRing();requestAnimationFrame(carLoop);})();
+
+/* STAR PICKER + REVIEWS */
+const picker=$('#starPicker'), starBtns=$$('#starPicker button');let rating=0;
+function paint(v){starBtns.forEach((b,i)=>b.classList.toggle('on',i<v));}
+function setRating(v){rating=v;paint(v);starBtns.forEach((b,i)=>b.setAttribute('aria-checked',i===v-1));}
+starBtns.forEach((b,i)=>{b.addEventListener('mouseenter',()=>paint(i+1));b.addEventListener('focus',()=>paint(i+1));b.addEventListener('click',()=>setRating(i+1));});
+picker.addEventListener('mouseleave',()=>paint(rating));picker.addEventListener('focusout',()=>paint(rating));
+picker.addEventListener('keydown',e=>{if(!['ArrowRight','ArrowUp','ArrowLeft','ArrowDown'].includes(e.key))return;e.preventDefault();const d=(e.key==='ArrowRight'||e.key==='ArrowUp')?1:-1;const n=Math.max(1,Math.min(5,(rating||1)+d));setRating(n);starBtns[n-1].focus();});
+function esc(v){return String(v).replace(/[&<>'"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c]));}
+function getSaved(){try{const d=JSON.parse(localStorage.getItem('ajwa-demo-reviews')||'[]');return Array.isArray(d)?d:[];}catch(e){return[];}}
+function initials(n){return n.split(/\s+/).filter(Boolean).slice(0,2).map(p=>p.charAt(0).toUpperCase()).join('')||'A';}
+function reviewMarkup(r){return '<article class="review-card"><div class="review-head"><div class="avatar">'+esc(initials(r.name))+'</div><div><strong>'+esc(r.name)+'</strong><div class="stars" aria-label="'+r.rating+' out of 5 stars">'+'★'.repeat(r.rating)+'☆'.repeat(5-r.rating)+'</div></div><span class="review-tag">'+esc(r.visit||'Your visit')+'</span></div><p>“'+esc(r.text)+'”</p></article>';}
+getSaved().slice(0,6).forEach(r=>{if(r&&r.name&&r.text&&r.rating>=1&&r.rating<=5)$('#reviewList').insertAdjacentHTML('afterbegin',reviewMarkup(r));});
+$('#reviewForm').addEventListener('submit',e=>{
+  e.preventDefault();const name=$('#revName').value.trim(),visit=$('#revVisit').value.trim(),text=$('#revText').value.trim();
+  if(!rating){showToast('Please pick a star rating first ⭐');return;}
+  if(!name||!text){showToast('Please add your name and a few words.');return;}
+  const review={name,visit,text,rating};
+  try{localStorage.setItem('ajwa-demo-reviews',JSON.stringify([review].concat(getSaved()).slice(0,10)));}catch(err){}
+  $('#reviewList').insertAdjacentHTML('afterbegin',reviewMarkup(review));
+  $('#reviewForm').reset();setRating(0);
+  showToast('Shukriya, '+name.split(' ')[0]+'! Your demo review was saved on this device. 🧡');
+});
+
+/* BUILDER UI -> 3D bridge */
+const fruits={
+  mango:{label:'Mango',emoji:'🥭',color:0xffa31f,base:220,price:250},
+  strawberry:{label:'Strawberry',emoji:'🍓',color:0xff4d6d,base:230,price:260},
+  banana:{label:'Banana',emoji:'🍌',color:0xffe45e,base:200,price:230},
+  chocolate:{label:'Chocolate',emoji:'🍫',color:0x6b3f1d,base:260,price:280},
+  oreo:{label:'Oreo',emoji:'🍪',color:0x3d3d55,base:260,price:320}
+};
+const topPrice={cream:30,cherry:20,mint:10,sprinkles:25,nuts:40};
+const topLabel={cream:'Cream',cherry:'Cherry',mint:'Mint',sprinkles:'Sprinkles',nuts:'Nuts'};
+const builderState={fruit:'mango',sweet:55,toppings:new Set(['cream','cherry'])};
+function builderCalc(){
+  const f=fruits[builderState.fruit];
+  let total=f.price+Math.round((builderState.sweet-50)/2);
+  builderState.toppings.forEach(t=>total+=topPrice[t]);
+  return {name:f.label+' Cream Shake',total};
+}
+function builderRefresh(){
+  const c=builderCalc();
+  $('#builderName').textContent=c.name;$('#builderPrice').textContent='Rs '+c.total;$('#builderTotal').textContent='Rs '+c.total;
+  const sweetWord=builderState.sweet<40?'Light':builderState.sweet<70?'Medium':'Extra thick';
+  $('#sweetLabel').textContent=sweetWord+' · '+builderState.sweet+'%';
+  $('#builderDesc').textContent=fruits[builderState.fruit].label+' · '+sweetWord+' sweetness · '+(builderState.toppings.size?[...builderState.toppings].map(t=>topLabel[t]).join(' + '):'No toppings');
+  dispatchEvent(new CustomEvent('ajwa:builder',{detail:{...builderState,toppings:[...builderState.toppings]}}));
+}
+$$('#fruitRow .chip').forEach(ch=>ch.addEventListener('click',()=>{
+  $$('#fruitRow .chip').forEach(x=>x.classList.remove('active'));ch.classList.add('active');builderState.fruit=ch.dataset.fruit;builderRefresh();
+}));
+$$('#toppingRow .chip').forEach(ch=>ch.addEventListener('click',()=>{
+  const on=ch.classList.toggle('active');ch.setAttribute('aria-pressed',on);
+  on?builderState.toppings.add(ch.dataset.top):builderState.toppings.delete(ch.dataset.top);builderRefresh();
+}));
+$('#sweetRange').addEventListener('input',e=>{builderState.sweet=+e.target.value;builderRefresh();});
+$('#builderAdd').addEventListener('click',()=>{
+  const c=builderCalc();
+  addToCart({name:c.name+' ('+fruits[builderState.fruit].label+', '+builderState.sweet+'%)',price:c.total,emoji:fruits[builderState.fruit].emoji});
+});
+$('#builderRandom').addEventListener('click',()=>{
+  const keys=Object.keys(fruits);const k=keys[Math.floor(Math.random()*keys.length)];
+  builderState.fruit=k;builderState.sweet=30+Math.floor(Math.random()*65);
+  $$('#fruitRow .chip').forEach(x=>x.classList.toggle('active',x.dataset.fruit===k));
+  $('#sweetRange').value=builderState.sweet;
+  ['cream','cherry','mint','sprinkles','nuts'].forEach(t=>{const on=Math.random()>.45;builderState.toppings[on?'add':'delete'](t);const ch=$('#toppingRow .chip[data-top="'+t+'"]');ch.classList.toggle('active',on);ch.setAttribute('aria-pressed',on);});
+  builderRefresh();showToast('🎲 Random 3D shake built! '+fruits[k].label+' flavour');
+});
+builderRefresh();
+
+/* COPY / YEAR / FALLBACK */
+function fallbackCopy(t){const a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(a);}
+$$('[data-copy]').forEach(b=>b.addEventListener('click',()=>{const t=b.dataset.copy;if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(()=>showToast('Plus code copied: '+t)).catch(()=>{fallbackCopy(t);showToast('Plus code: '+t);});else{fallbackCopy(t);showToast('Plus code: '+t);}}));
+$('#year').textContent=new Date().getFullYear();
+setTimeout(()=>{if(!window.__ajwa3dReady){const f=$('#stageFallback');if(f)f.classList.add('show');}},5500);
+})();
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function makeCanvasTexture(draw,w=256,h=256){const c=document.createElement('canvas');c.width=w;c.height=h;const ctx=c.getContext('2d');draw(ctx,w,h);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;return t;}
+const waffleTex=makeCanvasTexture((ctx,w,h)=>{ctx.fillStyle='#d99b5c';ctx.fillRect(0,0,w,h);ctx.strokeStyle='#a96932';ctx.lineWidth=8;for(let i=-256;i<512;i+=42){ctx.beginPath();ctx.moveTo(i,0);ctx.lineTo(i+256,256);ctx.stroke();ctx.beginPath();ctx.moveTo(i,256);ctx.lineTo(i+256,0);ctx.stroke();}},256,256);
+waffleTex.wrapS=waffleTex.wrapT=THREE.RepeatWrapping;waffleTex.repeat.set(2,3);
+const citrusTex=makeCanvasTexture((ctx)=>{ctx.clearRect(0,0,256,256);ctx.fillStyle='#ff9f1c';ctx.beginPath();ctx.arc(128,128,124,0,7);ctx.fill();ctx.fillStyle='#ffb347';ctx.beginPath();ctx.arc(128,128,108,0,7);ctx.fill();ctx.strokeStyle='rgba(255,244,214,.9)';ctx.lineWidth=5;for(let i=0;i<10;i++){const a=i/10*Math.PI*2;ctx.beginPath();ctx.moveTo(128,128);ctx.lineTo(128+Math.cos(a)*103,128+Math.sin(a)*103);ctx.stroke();}ctx.fillStyle='rgba(255,255,255,.7)';ctx.beginPath();ctx.arc(128,128,10,0,7);ctx.fill();});
+const strawTex=makeCanvasTexture((ctx)=>{ctx.fillStyle='#ff4d8d';ctx.fillRect(0,0,64,256);ctx.strokeStyle='rgba(255,255,255,.9)';ctx.lineWidth=15;for(let i=-64;i<320;i+=48){ctx.beginPath();ctx.moveTo(0,i);ctx.lineTo(64,i+42);ctx.stroke();}},64,256);
+strawTex.wrapS=strawTex.wrapT=THREE.RepeatWrapping;strawTex.repeat.set(1,2);
+const particleTex=makeCanvasTexture((ctx)=>{const g=ctx.createRadialGradient(32,32,0,32,32,30);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.3,'rgba(255,220,150,.9)');g.addColorStop(1,'rgba(255,180,80,0)');ctx.fillStyle=g;ctx.fillRect(0,0,64,64);},64,64);
+const shadowTex=makeCanvasTexture((ctx)=>{const g=ctx.createRadialGradient(256,256,10,256,256,250);g.addColorStop(0,'rgba(0,0,0,.62)');g.addColorStop(.42,'rgba(0,0,0,.34)');g.addColorStop(1,'rgba(0,0,0,0)');ctx.fillStyle=g;ctx.fillRect(0,0,512,512);},512,512);
+
+const glassMat=new THREE.MeshPhysicalMaterial({color:0xffffff,roughness:.06,transparent:true,opacity:.2,side:THREE.DoubleSide,clearcoat:1,clearcoatRoughness:.03,envMapIntensity:2.2,depthWrite:false});
+const iceMat=new THREE.MeshPhysicalMaterial({color:0xd9f7ff,roughness:.08,transparent:true,opacity:.55,clearcoat:1,clearcoatRoughness:.04,envMapIntensity:1.7,depthWrite:false});
+
+function scoopGeo(r){const g=new THREE.SphereGeometry(r,36,26);const p=g.attributes.position,v=new THREE.Vector3();for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i);const n=v.clone().normalize();v.multiplyScalar(1+.026*Math.sin(n.x*18+n.y*13)+.018*Math.cos(n.z*17-n.y*9));p.setXYZ(i,v.x,v.y,v.z);}g.computeVertexNormals();return g;}
+function citrusSlice(radius){const gr=new THREE.Group();const rind=new THREE.Mesh(new THREE.CylinderGeometry(radius,radius,.075,48),new THREE.MeshStandardMaterial({color:0xff8c00,roughness:.52}));rind.rotation.x=Math.PI/2;gr.add(rind);const fm=new THREE.MeshStandardMaterial({map:citrusTex,transparent:true,roughness:.48});const face=new THREE.Mesh(new THREE.CircleGeometry(radius*.9,48),fm);face.position.z=.043;gr.add(face);const back=face.clone();back.position.z=-.043;back.rotation.y=Math.PI;gr.add(back);return gr;}
+function mintLeaf(size){const gr=new THREE.Group();const leaf=new THREE.Mesh(new THREE.SphereGeometry(size,20,14),new THREE.MeshPhysicalMaterial({color:0x3ddc97,roughness:.58,clearcoat:.35}));leaf.scale.set(1.65,.16,.78);gr.add(leaf);const vein=new THREE.Mesh(new THREE.BoxGeometry(size*.035,size*.05,size*1.35),new THREE.MeshStandardMaterial({color:0xafffcf,roughness:.7}));vein.position.y=size*.13;gr.add(vein);return gr;}
+function straw(len=2.8){const m=new THREE.Mesh(new THREE.CylinderGeometry(.048,.048,len,18),new THREE.MeshPhysicalMaterial({map:strawTex,roughness:.32,clearcoat:.8}));return m;}
+function makeGlass(rTop,rBot,h,mat){const pts=[];for(let i=0;i<=24;i++){const t=i/24;pts.push(new THREE.Vector2(rBot+(rTop-rBot)*Math.pow(t,1.4),-h/2+t*h));}return new THREE.Mesh(new THREE.LatheGeometry(pts,72),mat||glassMat);}
+function liquidLathe(rTop,rBot,h,color,emissive=0x1a0d00){const pts=[];for(let i=0;i<=22;i++){const t=i/22;pts.push(new THREE.Vector2((rBot+(rTop-rBot)*Math.pow(t,1.4))*.92,-h/2+.05+t*(h-.12));}return new THREE.Mesh(new THREE.LatheGeometry(pts,72),new THREE.MeshPhysicalMaterial({color,roughness:.24,clearcoat:.9,clearcoatRoughness:.2,sheen:.55,sheenColor:new THREE.Color(0xffd08a),emissive,emissiveIntensity:.9}));}
+
+/* ============ HERO SCENE ============ */
+const canvas=document.getElementById('scene'), stage=document.getElementById('stageCard'), stageWrap=document.getElementById('stageWrap'), fallbackEl=document.getElementById('stageFallback');
+let renderer;
+try{renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:'high-performance'});}catch(e){fallbackEl&&fallbackEl.classList.add('show');}
+if(renderer){
+  renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.8));renderer.setClearColor(0x000000,0);
+  renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.22;
+  const scene=new THREE.Scene();
+  const camera=new THREE.PerspectiveCamera(38,1,.1,100);camera.position.set(0,.45,7.8);
+  const pmrem=new THREE.PMREMGenerator(renderer);scene.environment=pmrem.fromScene(new RoomEnvironment(),.04).texture;pmrem.dispose();
+  scene.add(new THREE.AmbientLight(0xffffff,.72));
+  const key=new THREE.DirectionalLight(0xfff3df,2.7);key.position.set(4,6,5);scene.add(key);
+  const fill=new THREE.DirectionalLight(0xa8ffe4,1);fill.position.set(-5,2,3);scene.add(fill);
+  const orangeLight=new THREE.PointLight(0xff7a18,28,18,2);orangeLight.position.set(-3.6,1.6,3.2);scene.add(orangeLight);
+  const pinkLight=new THREE.PointLight(0xff4d8d,24,18,2);pinkLight.position.set(3.6,-1.2,2.8);scene.add(pinkLight);
+  const mintLight=new THREE.PointLight(0x3ddc97,18,18,2);mintLight.position.set(0,3.8,-2.2);scene.add(mintLight);
+
+  const world=new THREE.Group();scene.add(world);
+  const productRoot=new THREE.Group();world.add(productRoot);
+
+  function createJuice(){
+    const g=new THREE.Group();
+    g.add(makeGlass(.69,.43,2.1));
+    const liq=liquidLathe(.69,.43,1.9,0xff9a1f);liq.position.y=-.12;g.add(liq);
+    const surf=new THREE.Mesh(new THREE.CircleGeometry(.61,56),new THREE.MeshPhysicalMaterial({color:0xffb84d,roughness:.18,clearcoat:1}));surf.rotation.x=-Math.PI/2;surf.position.y=.71;g.add(surf);
+    const rim=new THREE.Mesh(new THREE.TorusGeometry(.695,.019,10,72),new THREE.MeshPhysicalMaterial({color:0xffffff,roughness:.04,transparent:true,opacity:.72,envMapIntensity:2}));rim.rotation.x=Math.PI/2;rim.position.y=1.05;g.add(rim);
+    const st=straw();st.position.set(.3,.42,.08);st.rotation.z=-.22;g.add(st);
+    const ice=[];[[-.22,.42,.08,.29],[.18,.58,-.08,.25],[.02,.25,.2,.24]].forEach(c=>{const cube=new THREE.Mesh(new RoundedBoxGeometry(c[3],c[3],c[3],3,c[3]*.16),iceMat);cube.position.set(c[0],c[1],c[2]);cube.rotation.set(Math.random()*2,Math.random()*2,Math.random()*2);g.add(cube);ice.push(cube);});
+    const cit=citrusSlice(.33);cit.position.set(-.48,1,.22);cit.rotation.set(-.42,.28,.18);g.add(cit);
+    const mint=mintLeaf(.22);mint.position.set(.43,1.13,.06);mint.rotation.set(.25,-.4,-.35);g.add(mint);
+    const bubbles=[];const bg=new THREE.SphereGeometry(.026,10,8),bm=new THREE.MeshPhysicalMaterial({color:0xffe3a3,transparent:true,opacity:.48,roughness:.1});
+    for(let i=0;i<16;i++){const b=new THREE.Mesh(bg,bm);const a=Math.random()*Math.PI*2,r=Math.random()*.35;b.position.set(Math.cos(a)*r,-.85+Math.random()*1.45,Math.sin(a)*r);b.userData.speed=.16+Math.random()*.24;g.add(b);bubbles.push(b);}
+    g.userData.bubbles=bubbles;g.userData.ice=ice;return g;
+  }
+  function createIceCream(){
+    const g=new THREE.Group();
+    const cone=new THREE.Mesh(new THREE.ConeGeometry(.55,1.62,56),new THREE.MeshStandardMaterial({map:waffleTex,color:0xffd39a,roughness:.82}));cone.rotation.x=Math.PI;cone.position.y=-.66;g.add(cone);
+    const rim=new THREE.Mesh(new THREE.TorusGeometry(.52,.028,10,56),new THREE.MeshStandardMaterial({color:0xd99b5c,roughness:.8}));rim.rotation.x=Math.PI/2;rim.position.y=.15;g.add(rim);
+    [[0xffb020,.49,[0,.37,0]],[0xff8fb5,.45,[-.08,.83,.02]],[0xfff0cf,.4,[.09,1.22,.01]]].forEach(d=>{const s=new THREE.Mesh(scoopGeo(d[1]),new THREE.MeshPhysicalMaterial({color:d[0],roughness:.56,clearcoat:.32}));s.position.set(...d[2]);g.add(s);});
+    const sprGeo=new THREE.CylinderGeometry(.012,.012,.075,6);const spr=new THREE.InstancedMesh(sprGeo,new THREE.MeshStandardMaterial({roughness:.42}),46);const dummy=new THREE.Object3D();const cols=[0xff4d8d,0x3ddc97,0xffd54a,0x7c3aed,0xffffff];
+    for(let i=0;i<46;i++){const top=i<26;const center=top?new THREE.Vector3(.09,1.22,.01):new THREE.Vector3(-.08,.83,.02);const rad=top?.405:.455;const th=Math.random()*Math.PI*2,ph=Math.acos(2*Math.random()-1);const n=new THREE.Vector3(Math.sin(ph)*Math.cos(th),Math.cos(ph),Math.sin(ph)*Math.sin(th));dummy.position.copy(center).add(n.multiplyScalar(rad));dummy.rotation.set(Math.random()*Math.PI,Math.random()*Math.PI,Math.random()*Math.PI);dummy.scale.setScalar(.8+Math.random()*.5);dummy.updateMatrix();spr.setMatrixAt(i,dummy.matrix);spr.setColorAt(i,new THREE.Color(cols[i%5]));}
+    spr.instanceMatrix.needsUpdate=true;if(spr.instanceColor)spr.instanceColor.needsUpdate=true;g.add(spr);
+    const cherry=new THREE.Mesh(new THREE.SphereGeometry(.135,24,18),new THREE.MeshPhysicalMaterial({color:0xe11d48,roughness:.22,clearcoat:1}));cherry.position.set(.1,1.66,.02);g.add(cherry);
+    const stem=new THREE.Mesh(new THREE.CylinderGeometry(.014,.014,.22,8),new THREE.MeshStandardMaterial({color:0x3f6212,roughness:.8}));stem.position.set(.15,1.81,.02);stem.rotation.z=-.5;g.add(stem);
+    const wafer=new THREE.Mesh(new THREE.CylinderGeometry(.075,.075,.92,16),new THREE.MeshStandardMaterial({map:waffleTex,color:0xffd39a,roughness:.8}));wafer.position.set(.48,.55,.02);wafer.rotation.z=-.42;g.add(wafer);
+    return g;
+  }
+  function createFalooda(){
+    const g=new THREE.Group();
+    g.add(makeGlass(.54,.46,2.24));
+    const syrup=new THREE.Mesh(new THREE.CylinderGeometry(.44,.42,.42,48),new THREE.MeshPhysicalMaterial({color:0xff4d8d,roughness:.28,transparent:true,opacity:.88,clearcoat:.7}));syrup.position.y=-.89;g.add(syrup);
+    const milk=new THREE.Mesh(new THREE.CylinderGeometry(.45,.43,1.5,48),new THREE.MeshPhysicalMaterial({color:0xfff1dc,roughness:.32,transparent:true,opacity:.86,clearcoat:.45}));milk.position.y=-.18;g.add(milk);
+    const top=new THREE.Mesh(new THREE.CircleGeometry(.45,48),new THREE.MeshPhysicalMaterial({color:0xfff7e8,roughness:.25,clearcoat:.6}));top.rotation.x=-Math.PI/2;top.position.y=.57;g.add(top);
+    const rim=new THREE.Mesh(new THREE.TorusGeometry(.545,.018,10,64),new THREE.MeshPhysicalMaterial({color:0xffffff,roughness:.04,transparent:true,opacity:.7,envMapIntensity:2}));rim.rotation.x=Math.PI/2;rim.position.y=1.12;g.add(rim);
+    const jellyCols=[0xff4d8d,0x3ddc97,0xffd54a];for(let i=0;i<7;i++){const j=new THREE.Mesh(new RoundedBoxGeometry(.18,.18,.18,2,.035),new THREE.MeshPhysicalMaterial({color:jellyCols[i%3],roughness:.3,transparent:true,opacity:.78,clearcoat:.7}));const a=Math.random()*Math.PI*2,r=Math.random()*.28;j.position.set(Math.cos(a)*r,-.62+Math.random()*.9,Math.sin(a)*r);j.rotation.set(Math.random()*2,Math.random()*2,Math.random()*2);g.add(j);}
+    const seeds=[];const sg=new THREE.SphereGeometry(.026,8,6),sm=new THREE.MeshStandardMaterial({color:0x2d1b16,roughness:.7});
+    for(let i=0;i<26;i++){const s=new THREE.Mesh(sg,sm);const a=Math.random()*Math.PI*2,r=Math.random()*.32;s.position.set(Math.cos(a)*r,-.72+Math.random()*1.12,Math.sin(a)*r);s.userData.baseY=s.position.y;s.userData.phase=Math.random()*Math.PI*2;g.add(s);seeds.push(s);}
+    const vm=new THREE.MeshStandardMaterial({color:0xfff4cf,roughness:.7});for(let i=0;i<22;i++){const n=new THREE.Mesh(new THREE.CylinderGeometry(.012,.012,.19,6),vm);const a=Math.random()*Math.PI*2,r=Math.random()*.3;n.position.set(Math.cos(a)*r,-.55+Math.random()*.95,Math.sin(a)*r);n.rotation.set(Math.random()*Math.PI,Math.random()*Math.PI,Math.random()*Math.PI);g.add(n);}
+    const scoop=new THREE.Mesh(scoopGeo(.42),new THREE.MeshPhysicalMaterial({color:0xff9ec4,roughness:.55,clearcoat:.35}));scoop.position.y=1.16;g.add(scoop);
+    const st=straw(2.85);st.position.set(.27,.42,.04);st.rotation.z=-.18;g.add(st);
+    const mint=mintLeaf(.23);mint.position.set(-.28,1.35,.02);mint.rotation.set(.2,.3,.35);g.add(mint);
+    g.userData.seeds=seeds;return g;
+  }
+  function createShake(){
+    const g=new THREE.Group();
+    g.add(makeGlass(.6,.45,2.3));
+    const liq=liquidLathe(.6,.45,2,0x5a3a22,0x140a00);liq.position.y=-.12;g.add(liq);
+    const cream=new THREE.Mesh(scoopGeo(.52),new THREE.MeshPhysicalMaterial({color:0xfff6e8,roughness:.6,clearcoat:.3}));cream.scale.set(1,.72,1);cream.position.y=1.08;g.add(cream);
+    const cream2=new THREE.Mesh(scoopGeo(.34),new THREE.MeshPhysicalMaterial({color:0xfff6e8,roughness:.6,clearcoat:.3}));cream2.scale.set(1,.7,1);cream2.position.set(-.28,1.22,.06);g.add(cream2);
+    const drizzle=new THREE.Mesh(new THREE.TorusGeometry(.34,.03,8,40,Math.PI*1.5),new THREE.MeshPhysicalMaterial({color:0x3b1d0e,roughness:.25,clearcoat:.8}));drizzle.rotation.set(Math.PI/2,.3,.4);drizzle.position.y=1.14;g.add(drizzle);
+    const st=straw(3);st.position.set(.24,.5,.05);st.rotation.z=-.2;g.add(st);
+    const cookies=[];for(let i=0;i<4;i++){const c=new THREE.Mesh(new THREE.CylinderGeometry(.14,.14,.035,20),new THREE.MeshStandardMaterial({color:0x4a3220,roughness:.85}));const a=i*1.7+.4;c.position.set(Math.cos(a)*.34,1.18+Math.random()*.08,Math.sin(a)*.34);c.rotation.set(Math.random()*.6,Math.random()*3,Math.random()*.6);g.add(c);cookies.push(c);}
+    const cherry=new THREE.Mesh(new THREE.SphereGeometry(.12,24,18),new THREE.MeshPhysicalMaterial({color:0xe11d48,roughness:.2,clearcoat:1}));cherry.position.set(-.1,1.5,.05);g.add(cherry);
+    g.userData.cookies=cookies;return g;
+  }
+  function createKulfi(){
+    const g=new THREE.Group();
+    const bowl=new THREE.Mesh(new THREE.SphereGeometry(.78,40,20,0,Math.PI*2,Math.PI*.55,Math.PI*.45),new THREE.MeshPhysicalMaterial({color:0xffd54a,roughness:.25,metalness:.55,clearcoat:.8,side:THREE.DoubleSide}));bowl.rotation.x=Math.PI;bowl.position.y=-.35;g.add(bowl);
+    const base=new THREE.Mesh(new THREE.CylinderGeometry(.8,.68,.18,48),new THREE.MeshPhysicalMaterial({color:0xff9f1c,roughness:.3,metalness:.5,clearcoat:.7}));base.position.y=-.85;g.add(base);
+    const kulfi=new THREE.Mesh(new RoundedBoxGeometry(.52,.95,.52,5,.12),new THREE.MeshPhysicalMaterial({color:0xfff3d6,roughness:.5,clearcoat:.4}));kulfi.position.y=.12;kulfi.rotation.set(.12,0,-.12);g.add(kulfi);
+    const nutGeo=new THREE.SphereGeometry(.05,10,8);const nutMat=new THREE.MeshStandardMaterial({color:0x8a5a2b,roughness:.6});
+    for(let i=0;i<14;i++){const n=new THREE.Mesh(nutGeo,nutMat);n.scale.set(1,.6,1);const a=Math.random()*Math.PI*2,r=Math.random()*.16;n.position.set(Math.cos(a)*r,.62+Math.random()*.04,Math.sin(a)*r);g.add(n);}
+    const saffron=new THREE.Mesh(new THREE.TorusGeometry(.14,.02,8,24),new THREE.MeshStandardMaterial({color:0xff7a18,roughness:.6}));saffron.rotation.x=Math.PI/2;saffron.position.y=.62;g.add(saffron);
+    const mint=mintLeaf(.2);mint.position.set(.32,.55,.1);mint.rotation.z=-.5;g.add(mint);
+    return g;
+  }
+  function createLassi(){
+    const g=new THREE.Group();
+    g.add(makeGlass(.62,.44,2.1));
+    const liq=liquidLathe(.62,.44,1.85,0xffc21c,0x2a1a00);liq.position.y=-.1;g.add(liq);
+    const mangoPiece=new THREE.Mesh(new RoundedBoxGeometry(.3,.22,.22,3,.06),new THREE.MeshPhysicalMaterial({color:0xffd23f,roughness:.4,clearcoat:.5}));mangoPiece.position.set(.05,.68,.05);mangoPiece.rotation.set(.4,.5,.2);g.add(mangoPiece);
+    const st=straw();st.position.set(.28,.4,.06);st.rotation.z=-.2;g.add(st);
+    const mint=mintLeaf(.24);mint.position.set(-.42,1.02,.1);mint.rotation.set(-.3,.4,.3);g.add(mint);
+    const bubbles=[];const bg=new THREE.SphereGeometry(.025,10,8),bm=new THREE.MeshPhysicalMaterial({color:0xffe3a3,transparent:true,opacity:.5,roughness:.1});
+    for(let i=0;i<14;i++){const b=new THREE.Mesh(bg,bm);const a=Math.random()*Math.PI*2,r=Math.random()*.35;b.position.set(Math.cos(a)*r,-.8+Math.random()*1.4,Math.sin(a)*r);b.userData.speed=.15+Math.random()*.2;g.add(b);bubbles.push(b);}
+    g.userData.bubbles=bubbles;return g;
+  }
+
+  function createOrange(){const g=new THREE.Group();const o=new THREE.Mesh(new THREE.SphereGeometry(.35,32,24),new THREE.MeshPhysicalMaterial({color:0xff9d2e,roughness:.48,clearcoat:.45}));g.add(o);const l=mintLeaf(.18);l.position.set(.13,.33,0);l.rotation.z=-.45;g.add(l);return g;}
+  function createMangoFruit(){const g=new THREE.Group();const m=new THREE.Mesh(new THREE.SphereGeometry(.38,32,24),new THREE.MeshPhysicalMaterial({color:0xffc21c,roughness:.42,clearcoat:.55}));m.scale.set(1.22,.82,.92);g.add(m);const l=mintLeaf(.19);l.position.set(.16,.3,0);l.rotation.z=-.5;g.add(l);return g;}
+  function createStrawberry(){const g=new THREE.Group();const b=new THREE.Mesh(new THREE.SphereGeometry(.3,32,24),new THREE.MeshPhysicalMaterial({color:0xff4d5e,roughness:.4,clearcoat:.6}));b.scale.set(1,1.22,1);g.add(b);const sg=new THREE.SphereGeometry(.015,6,5);const sm=new THREE.MeshStandardMaterial({color:0xffe08a,roughness:.65});const seeds=new THREE.InstancedMesh(sg,sm,30);const d=new THREE.Object3D();for(let i=0;i<30;i++){const th=Math.random()*Math.PI*2,ph=Math.acos(2*Math.random()-1);d.position.set(Math.sin(ph)*Math.cos(th)*.302,Math.cos(ph)*.365,Math.sin(ph)*Math.sin(th)*.302);d.scale.setScalar(.8+Math.random()*.5);d.updateMatrix();seeds.setMatrixAt(i,d.matrix);}seeds.instanceMatrix.needsUpdate=true;g.add(seeds);for(let i=0;i<5;i++){const l=mintLeaf(.13);const a=i/5*Math.PI*2;l.position.set(Math.cos(a)*.1,.34,Math.sin(a)*.1);l.rotation.set(.3,a,.4);g.add(l);}return g;}
+  function createLemon(){const g=new THREE.Group();const l=new THREE.Mesh(new THREE.SphereGeometry(.3,32,24),new THREE.MeshPhysicalMaterial({color:0xffd93d,roughness:.45,clearcoat:.5}));l.scale.set(1.25,.85,.85);g.add(l);const leaf=mintLeaf(.16);leaf.position.set(.15,.25,0);leaf.rotation.z=-.5;g.add(leaf);return g;}
+  function createWatermelon(){const g=new THREE.Group();const rind=new THREE.Mesh(new THREE.CylinderGeometry(.4,.4,.16,36,1,false,0,Math.PI),new THREE.MeshStandardMaterial({color:0x2e9e5b,roughness:.5,side:THREE.DoubleSide}));g.add(rind);const flesh=new THREE.Mesh(new THREE.CylinderGeometry(.35,.35,.17,36,1,false,0,Math.PI),new THREE.MeshStandardMaterial({color:0xff4d6d,roughness:.45}));g.add(flesh);g.rotation.z=.5;return g;}
+  function createBanana(){const g=new THREE.Group();const b=new THREE.Mesh(new THREE.TorusGeometry(.34,.1,12,24,Math.PI*1.35),new THREE.MeshPhysicalMaterial({color:0xffe45e,roughness:.5,clearcoat:.4}));g.add(b);return g;}
+
+  let activeProduct=window.__ajwaProduct||'juice';
+  if(!['juice','icecream','falooda','shake','kulfi','lassi'].includes(activeProduct))activeProduct='juice';
+  const products={juice:createJuice(),icecream:createIceCream(),falooda:createFalooda(),shake:createShake(),kulfi:createKulfi(),lassi:createLassi()};
+  Object.keys(products).forEach(k=>{const p=products[k];p.userData.targetScale=k===activeProduct?1:0;p.scale.setScalar(k===activeProduct?1:.001);p.visible=k===activeProduct;productRoot.add(p);});
+
+  /* Orbit rings + floating decor */
+  const orbitGroup=new THREE.Group();world.add(orbitGroup);
+  const ring1=new THREE.Mesh(new THREE.TorusGeometry(1.85,.012,8,120),new THREE.MeshBasicMaterial({color:0xffb020,transparent:true,opacity:.75}));ring1.rotation.x=Math.PI/2.35;orbitGroup.add(ring1);
+  const ring2=new THREE.Mesh(new THREE.TorusGeometry(2.2,.01,8,120),new THREE.MeshBasicMaterial({color:0xff4d8d,transparent:true,opacity:.55}));ring2.rotation.x=Math.PI/1.8;ring2.rotation.y=.4;orbitGroup.add(ring2);
+  const ringOrbs=[];
+  for(let i=0;i<8;i++){const o=new THREE.Mesh(new THREE.SphereGeometry(.045,12,10),new THREE.MeshBasicMaterial({color:i%2?0xffd54a:0xff4d8d}));const a=i/8*Math.PI*2;o.position.set(Math.cos(a)*1.85,.18*Math.sin(a),Math.sin(a)*1.85);orbitGroup.add(o);ringOrbs.push(o);}
+
+  const decor=[];
+  function addDecor(obj,pos,phase,amp,speed,spin){obj.position.copy(pos);world.add(obj);decor.push({obj,baseY:pos.y,phase,amp,speed,spin});}
+  addDecor(createOrange(),new THREE.Vector3(-2.15,.95,.5),0,.12,.9,.45);
+  addDecor(createMangoFruit(),new THREE.Vector3(2.1,1.2,.2),1.7,.14,.75,-.35);
+  addDecor(createStrawberry(),new THREE.Vector3(-1.95,-.68,.75),3.1,.1,1.05,.4);
+  addDecor(createLemon(),new THREE.Vector3(1.98,-.8,.65),4.4,.09,.85,-.3);
+  addDecor(createWatermelon(),new THREE.Vector3(-2.25,1.5,-.5),2.3,.1,.8,.3);
+  addDecor(createBanana(),new THREE.Vector3(2.3,.3,-.55),5.2,.11,.7,-.4);
+  const ml=mintLeaf(.27);ml.rotation.set(.2,.4,-.3);addDecor(ml,new THREE.Vector3(-1.45,-1.25,.75),2.2,.06,.7,.2);
+  const mr=mintLeaf(.24);mr.rotation.set(-.2,-.5,.4);addDecor(mr,new THREE.Vector3(1.35,-1.28,.7),5.1,.06,.8,-.2);
+  const floatingIce=[];
+  [[2.2,.18,-.42,.28],[-2.25,-.92,.36,.25],[.98,1.65,.68,.22],[-.12,-1.55,.88,.23],[2.45,1.5,.3,.24]].forEach((c,i)=>{const cube=new THREE.Mesh(new RoundedBoxGeometry(c[3],c[3],c[3],3,c[3]*.16),iceMat);cube.position.set(c[0],c[1],c[2]);cube.rotation.set(Math.random()*3,Math.random()*3,Math.random()*3);world.add(cube);floatingIce.push({obj:cube,baseY:c[1],phase:i*1.3});});
+
+  /* Particles */
+  const pCount=260,pPos=new Float32Array(pCount*3);
+  for(let i=0;i<pCount;i++){const r=2.6+Math.random()*2.4,th=Math.random()*Math.PI*2,ph=Math.acos(2*Math.random()-1);pPos[i*3]=r*Math.sin(ph)*Math.cos(th);pPos[i*3+1]=Math.cos(ph)*2.2+Math.random()*.6;pPos[i*3+2]=r*Math.sin(ph)*Math.sin(th)*.7;}
+  const pGeo=new THREE.BufferGeometry();pGeo.setAttribute('position',new THREE.BufferAttribute(pPos,3));
+  const particles=new THREE.Points(pGeo,new THREE.PointsMaterial({size:.07,map:particleTex,transparent:true,opacity:.85,depthWrite:false,color:0xffd98a,blending:THREE.AdditiveBlending}));scene.add(particles);
+
+  /* Platform */
+  const platform=new THREE.Group();scene.add(platform);
+  const base=new THREE.Mesh(new THREE.CylinderGeometry(2.42,2.52,.16,96),new THREE.MeshPhysicalMaterial({color:0x0a241b,roughness:.24,metalness:.22,clearcoat:.9}));base.position.y=-1.58;platform.add(base);
+  const pTop=new THREE.Mesh(new THREE.CircleGeometry(2.42,96),new THREE.MeshPhysicalMaterial({color:0x0d2b21,roughness:.3,metalness:.12,clearcoat:.75}));pTop.rotation.x=-Math.PI/2;pTop.position.y=-1.495;platform.add(pTop);
+  const ringMat=new THREE.MeshStandardMaterial({color:0xffb020,emissive:0xff7a18,emissiveIntensity:1.8,roughness:.3});
+  const pRing=new THREE.Mesh(new THREE.TorusGeometry(2.4,.024,10,120),ringMat);pRing.rotation.x=Math.PI/2;pRing.position.y=-1.48;platform.add(pRing);
+  const innerRing=new THREE.Mesh(new THREE.TorusGeometry(2.12,.009,8,120),new THREE.MeshBasicMaterial({color:0xff4d8d,transparent:true,opacity:.6}));innerRing.rotation.x=Math.PI/2;innerRing.position.y=-1.475;platform.add(innerRing);
+  const shadow=new THREE.Mesh(new THREE.PlaneGeometry(4.8,4.8),new THREE.MeshBasicMaterial({map:shadowTex,transparent:true,depthWrite:false,opacity:.85}));shadow.rotation.x=-Math.PI/2;shadow.position.y=-1.465;platform.add(shadow);
+
+  /* Interaction: drag rotate + zoom */
+  let dragging=false,px=0,py=0,rotY=.55,rotX=.08,vel=0,zoom=7.8;
+  function onDown(e){dragging=true;px=e.clientX;py=e.clientY;canvas.classList.add('dragging');stage.classList.add('dragging');stageWrap.classList.add('dragged');canvas.setPointerCapture(e.pointerId);}
+  function onMove(e){if(!dragging)return;const dx=e.clientX-px,dy=e.clientY-py;px=e.clientX;py=e.clientY;vel=dx*.006;rotY+=dx*.005;rotX=THREE.MathUtils.clamp(rotX+dy*.003,-.28,.35);}
+  function onUp(){dragging=false;canvas.classList.remove('dragging');stage.classList.remove('dragging');}
+  canvas.addEventListener('pointerdown',onDown);canvas.addEventListener('pointermove',onMove);canvas.addEventListener('pointerup',onUp);canvas.addEventListener('pointercancel',onUp);
+  canvas.addEventListener('wheel',e=>{e.preventDefault();zoom=THREE.MathUtils.clamp(zoom+e.deltaY*.006,5.6,10.5);},{passive:false});
+  stage.addEventListener('pointerdown',e=>{if(e.target===stage){dragging=true;px=e.clientX;py=e.clientY;}});
+  stage.addEventListener('pointermove',e=>{if(dragging&&e.target===stage){const dx=e.clientX-px;px=e.clientX;rotY+=dx*.005;}});
+  stage.addEventListener('pointerup',()=>{dragging=false;});
+  addEventListener('ajwa:reset',()=>{rotY=.55;rotX=.08;zoom=7.8;vel=0;});
+  const themes={juice:{key:0xfff3df,ring:0xffb020,light:0xff7a18},icecream:{key:0xffe8f0,ring:0xff4d8d,light:0xff4d8d},falooda:{key:0xffd9e8,ring:0xff4d8d,light:0xff4d8d},shake:{key:0xffe0c0,ring:0xff9f1c,light:0xff7a18},kulfi:{key:0xfff6d8,ring:0xffd54a,light:0xffb020},lassi:{key:0xfff0b0,ring:0xffc21c,light:0xff9f1c}};
+  addEventListener('ajwa:product',e=>{
+    const k=e.detail;if(!products[k])return;
+    Object.keys(products).forEach(key=>products[key].userData.targetScale=key===k?1:0);
+    const t=themes[k];if(t){key.color.setHex(t.key);ringMat.color.setHex(t.ring);ringMat.emissive.setHex(t.ring);orangeLight.color.setHex(t.light);}
+  });
+
+  function resize(){const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();}
+  new ResizeObserver(resize).observe(stage);resize();
+  const clock=new THREE.Clock();
+  function animate(){
+    requestAnimationFrame(animate);const t=clock.getElapsedTime();
+    if(!dragging&&!reduceMotion){rotY+=vel;vel*=.94;if(Math.abs(vel)<.0004)rotY+=.0022;}
+    productRoot.rotation.y=rotY;productRoot.rotation.x=rotX;
+    camera.position.z+=(zoom-camera.position.z)*.08;
+    camera.position.y=.45+Math.sin(t*.6)*.06;camera.lookAt(0,.05,0);
+    productRoot.position.y=Math.sin(t*1.4)*.08;
+    world.position.y=Math.sin(t*.9)*.04;
+    orbitGroup.rotation.y=t*.35;orbitGroup.rotation.x=.2+Math.sin(t*.5)*.1;orbitGroup.position.y=Math.sin(t*1.2)*.05;
+    ringMat.emissiveIntensity=1.5+Math.sin(t*2.4)*.5;innerRing.material.opacity=.45+Math.sin(t*1.8)*.18;
+    decor.forEach(d=>{d.obj.position.y=d.baseY+Math.sin(t*d.speed+d.phase)*d.amp;d.obj.rotation.y+=d.spin*.008;d.obj.rotation.x=Math.sin(t*.6+d.phase)*.08;});
+    floatingIce.forEach(f=>{f.obj.position.y=f.baseY+Math.sin(t*.9+f.phase)*.1;f.obj.rotation.x+=.006;f.obj.rotation.y+=.008;});
+    particles.rotation.y=t*.045;particles.position.y=Math.sin(t*.4)*.08;
+    Object.values(products).forEach(p=>{
+      const target=p.userData.targetScale||0;
+      p.scale.setScalar(THREE.MathUtils.lerp(p.scale.x,target,.09));
+      p.visible=p.scale.x>.01;
+      if(p.userData.bubbles)p.userData.bubbles.forEach(b=>{b.position.y+=b.userData.speed*.016;if(b.position.y>.7)b.position.y=-.9;});
+      if(p.userData.ice)p.userData.ice.forEach((c,i)=>{c.rotation.x+=.005*(i+1);c.rotation.y+=.006*(i+1);});
+      if(p.userData.seeds)p.userData.seeds.forEach(s=>{s.position.y=s.userData.baseY+Math.sin(t*1.6+s.userData.phase)*.03;});
+      if(p.userData.cookies)p.userData.cookies.forEach((c,i)=>{c.position.y+=Math.sin(t*1.3+i)*.0012;});
+    });
+    renderer.render(scene,camera);
+  }
+  animate();window.__ajwa3dReady=true;
+}
+
+/* ============ BUILDER SCENE ============ */
+const bCanvas=document.getElementById('builderScene'), bStage=document.getElementById('builderStage');
+let bRenderer;
+try{bRenderer=new THREE.WebGLRenderer({canvas:bCanvas,antialias:true,alpha:true});}catch(e){}
+if(bRenderer){
+  bRenderer.setPixelRatio(Math.min(devicePixelRatio||1,1.8));bRenderer.setClearColor(0x000000,0);
+  bRenderer.outputColorSpace=THREE.SRGBColorSpace;bRenderer.toneMapping=THREE.ACESFilmicToneMapping;bRenderer.toneMappingExposure=1.15;
+  const bScene=new THREE.Scene();
+  const bCam=new THREE.PerspectiveCamera(38,1,.1,100);bCam.position.set(0,.6,7.2);
+  const pm=new THREE.PMREMGenerator(bRenderer);bScene.environment=pm.fromScene(new RoomEnvironment(),.04).texture;pm.dispose();
+  bScene.add(new THREE.AmbientLight(0xffffff,.8));
+  const bl=new THREE.DirectionalLight(0xfff3df,2.6);bl.position.set(4,6,5);bScene.add(bl);
+  const bl2=new THREE.PointLight(0x3ddc97,20,16,2);bl2.position.set(-3,2,3);bScene.add(bl2);
+
+  const bRoot=new THREE.Group();bScene.add(bRoot);
+  bRoot.add(makeGlass(.62,.45,2.2));
+  const fruitLayer=new THREE.Mesh(new THREE.CylinderGeometry(.52,.42,.9,48),new THREE.MeshPhysicalMaterial({color:0xffa31f,roughness:.25,clearcoat:.9}));
+  fruitLayer.position.y=-.62;bRoot.add(fruitLayer);
+  const milkLayer=new THREE.Mesh(new THREE.CylinderGeometry(.56,.5,1.05,48),new THREE.MeshPhysicalMaterial({color:0xfff4e0,roughness:.3,transparent:true,opacity:.92,clearcoat:.6}));
+  milkLayer.position.y=.18;bRoot.add(milkLayer);
+  const topSurf=new THREE.Mesh(new THREE.CircleGeometry(.54,48),new THREE.MeshPhysicalMaterial({color:0xfff7e8,roughness:.25,clearcoat:.6}));
+  topSurf.rotation.x=-Math.PI/2;topSurf.position.y=.7;bRoot.add(topSurf);
+  const rim=new THREE.Mesh(new THREE.TorusGeometry(.625,.018,10,64),new THREE.MeshPhysicalMaterial({color:0xffffff,roughness:.04,transparent:true,opacity:.7,envMapIntensity:2}));rim.rotation.x=Math.PI/2;rim.position.y=1.1;bRoot.add(rim);
+  const bstraw=straw(2.9);bstraw.position.set(.27,.5,.05);bstraw.rotation.z=-.18;bRoot.add(bstraw);
+  const creamGrp=new THREE.Group();bRoot.add(creamGrp);
+  const cream1=new THREE.Mesh(scoopGeo(.5),new THREE.MeshPhysicalMaterial({color:0xfff6e8,roughness:.6,clearcoat:.3}));cream1.scale.set(1,.72,1);cream1.position.y=1.12;creamGrp.add(cream1);
+  const cream2=new THREE.Mesh(scoopGeo(.32),new THREE.MeshPhysicalMaterial({color:0xfff6e8,roughness:.6,clearcoat:.3}));cream2.scale.set(1,.7,1);cream2.position.set(-.3,1.26,.06);creamGrp.add(cream2);
+  const cherryGrp=new THREE.Group();bRoot.add(cherryGrp);
+  const cherry=new THREE.Mesh(new THREE.SphereGeometry(.12,24,18),new THREE.MeshPhysicalMaterial({color:0xe11d48,roughness:.2,clearcoat:1}));cherry.position.set(-.08,1.5,.05);cherryGrp.add(cherry);
+  const cstem=new THREE.Mesh(new THREE.CylinderGeometry(.014,.014,.2,8),new THREE.MeshStandardMaterial({color:0x3f6212,roughness:.8}));cstem.position.set(-.03,1.64,.05);cstem.rotation.z=-.45;cherryGrp.add(cstem);
+  const mintGrp=new THREE.Group();const mint=mintLeaf(.24);mintGrp.add(mint);mintGrp.position.set(.42,1.2,.05);mintGrp.rotation.set(.2,-.4,.3);bRoot.add(mintGrp);
+  const sprGrp=new THREE.Group();bRoot.add(sprGrp);
+  const sprGeo=new THREE.CylinderGeometry(.012,.012,.08,6);const spr=new THREE.InstancedMesh(sprGeo,new THREE.MeshStandardMaterial({roughness:.4}),30);const d=new THREE.Object3D();const cols=[0xff4d8d,0x3ddc97,0xffd54a,0x7c3aed,0xffffff];
+  for(let i=0;i<30;i++){const th=Math.random()*Math.PI*2,ph=Math.acos(2*Math.random()-.35);const n=new THREE.Vector3(Math.sin(ph)*Math.cos(th),Math.cos(ph),Math.sin(ph)*Math.sin(th));d.position.copy(n.multiplyScalar(.49));d.position.y=1.12+d.position.y*.35;d.rotation.set(Math.random()*3,Math.random()*3,Math.random()*3);d.updateMatrix();spr.setMatrixAt(i,d.matrix);spr.setColorAt(i,new THREE.Color(cols[i%5]));}
+  spr.instanceMatrix.needsUpdate=true;if(spr.instanceColor)spr.instanceColor.needsUpdate=true;sprGrp.add(spr);
+  const nutGrp=new THREE.Group();bRoot.add(nutGrp);
+  for(let i=0;i<10;i++){const n=new THREE.Mesh(new THREE.SphereGeometry(.055,10,8),new THREE.MeshStandardMaterial({color:0x8a5a2b,roughness:.6}));n.scale.set(1,.6,1);const a=Math.random()*Math.PI*2;n.position.set(Math.cos(a)*.36,1.28+Math.random()*.05,Math.sin(a)*.36);nutGrp.add(n);}
+  const bubbles=[];const bg=new THREE.SphereGeometry(.025,10,8),bm=new THREE.MeshPhysicalMaterial({color:0xffe3a3,transparent:true,opacity:.5,roughness:.1});
+  for(let i=0;i<14;i++){const b=new THREE.Mesh(bg,bm);const a=Math.random()*Math.PI*2,r=Math.random()*.4;b.position.set(Math.cos(a)*r,-.9+Math.random()*1.6,Math.sin(a)*r);b.userData.speed=.14+Math.random()*.2;bRoot.add(b);bubbles.push(b);}
+  const bBase=new THREE.Mesh(new THREE.CylinderGeometry(1.5,1.6,.14,64),new THREE.MeshPhysicalMaterial({color:0x0a241b,roughness:.25,metalness:.2,clearcoat:.9}));bBase.position.y=-1.45;bScene.add(bBase);
+  const bRing=new THREE.Mesh(new THREE.TorusGeometry(1.5,.02,10,96),new THREE.MeshStandardMaterial({color:0x3ddc97,emissive:0x3ddc97,emissiveIntensity:1.6,roughness:.3}));bRing.rotation.x=Math.PI/2;bRing.position.y=-1.37;bScene.add(bRing);
+
+  const fruitColors={mango:0xffa31f,strawberry:0xff4d6d,banana:0xffe45e,chocolate:0x6b3f1d,oreo:0x3d3d55};
+  function updateBuilder(detail){
+    if(!detail)return;
+    fruitLayer.material.color.setHex(fruitColors[detail.fruit]||0xffa31f);
+    const h=.55+(detail.sweet/100)*.55;fruitLayer.scale.y=h;fruitLayer.position.y=-.95+h*.45;
+    milkLayer.material.opacity=.85+(detail.sweet/100)*.13;
+    creamGrp.visible=detail.toppings.includes('cream');
+    cherryGrp.visible=detail.toppings.includes('cherry');
+    mintGrp.visible=detail.toppings.includes('mint');
+    sprGrp.visible=detail.toppings.includes('sprinkles');
+    nutGrp.visible=detail.toppings.includes('nuts');
+    bRing.material.color.setHex(fruitColors[detail.fruit]||0x3ddc97);bRing.material.emissive.setHex(fruitColors[detail.fruit]||0x3ddc97);
+  }
+  addEventListener('ajwa:builder',e=>updateBuilder(e.detail));
+  updateBuilder({fruit:'mango',sweet:55,toppings:['cream','cherry']});
+
+  let bDrag=false,bpx=0,brotY=.6,brotX=.08,bvel=0;
+  bCanvas.addEventListener('pointerdown',e=>{bDrag=true;bpx=e.clientX;bCanvas.style.cursor='grabbing';bCanvas.setPointerCapture(e.pointerId);});
+  bCanvas.addEventListener('pointermove',e=>{if(!bDrag)return;brotY+=(e.clientX-bpx)*.006;bvel=(e.clientX-bpx)*.006;bpx=e.clientX;});
+  const bUp=()=>{bDrag=false;bCanvas.style.cursor='grab';};bCanvas.addEventListener('pointerup',bUp);bCanvas.addEventListener('pointercancel',bUp);
+  function bResize(){const w=bStage.clientWidth,h=bStage.clientHeight;if(!w||!h)return;bRenderer.setSize(w,h,false);bCam.aspect=w/h;bCam.updateProjectionMatrix();}
+  new ResizeObserver(bResize).observe(bStage);bResize();
+  const bClock=new THREE.Clock();
+  (function bAnim(){requestAnimationFrame(bAnim);const t=bClock.getElapsedTime();
+    if(!bDrag){brotY+=bvel;bvel*=.94;if(!reduceMotion)brotY+=.0035;}
+    bRoot.rotation.y=brotY;bRoot.rotation.x=brotX;bRoot.position.y=Math.sin(t*1.4)*.07;
+    bRing.material.emissiveIntensity=1.4+Math.sin(t*2.2)*.5;
+    bubbles.forEach(b=>{b.position.y+=b.userData.speed*.015;if(b.position.y>.55)b.position.y=-.95;});
+    bRenderer.render(bScene,bCam);})();
+}
+</script>
+</body>
+</html>
